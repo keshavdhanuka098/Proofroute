@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.tsx'],theme:{extend:{colors:{ink:'#080A0B',lime:'#C6FF4D',silver:'#C9CFD1',mute:'#7C8588',line:'#22282B'},fontFamily:{sans:['Space Grotesk','sans-serif'],mono:['IBM Plex Mono','monospace']}}}}

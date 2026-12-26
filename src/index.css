@@ -1,0 +1,12 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-ink text-silver font-sans antialiased}
+:focus-visible{@apply outline outline-2 outline-lime}
+.panel{@apply border border-line p-5 min-w-0}
+.btn{@apply border border-line px-3 py-2 text-sm hover:border-lime transition-colors}
+.on{@apply bg-lime text-ink border-lime}
+h2{@apply text-white text-lg font-medium mb-3}
+input[type=range]{@apply w-full accent-lime}
+td,th{@apply text-left py-2 pr-4 border-b border-line whitespace-nowrap font-normal}
+.logo{stroke-dasharray:1;animation:draw 1.2s ease}
+@keyframes draw{from{stroke-dashoffset:1}}
+@media(prefers-reduced-motion:reduce){.logo{animation:none}}
