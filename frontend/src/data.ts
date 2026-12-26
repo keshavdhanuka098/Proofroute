@@ -1,5 +1,5 @@
 // All demonstration data is SIMULATED. Swap `loadRequests` for a FastAPI call to go live.
-import SHARED from '../shared/models.json';
+import SHARED from '../../shared/models.json';
 export type Fault='ok'|'down'|'slow'|'degraded';
 export interface Model{id:string;name:string;compute:number;cost:number;latency:number;reliability:number;accuracy:number;pos:[number,number,number]}
 export interface Request{id:string;task:string;difficulty:number;minute:number;signals?:string[]}

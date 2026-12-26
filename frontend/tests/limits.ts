@@ -1,6 +1,6 @@
 import assert from 'node:assert';
 import {Fault,Faults,MODELS,benchmark,loadRequests,outcomeLabel,route} from '../src/data';
-import cases from '../shared/parity.json';
+import cases from '../../shared/parity.json';
 const F:Fault[]=['ok','down','slow','degraded'],R=loadRequests();
 const faultSets:Faults[]=[{},...MODELS.flatMap(m=>F.slice(1).map(f=>({[m.id]:f}))),{ember:'down',quartz:'down'},{vector:'down',atlas:'slow'},Object.fromEntries(MODELS.map(m=>[m.id,'down' as Fault]))];
 const seen={decisions:0,repeatedChecks:0,retryPassed:0,strictFailedWithheld:0,exhausted:0};
