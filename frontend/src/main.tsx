@@ -8,6 +8,8 @@ import {Terminal,Activity,FlaskConical,GitBranch,Network,ShieldAlert,SlidersHori
 import './index.css';
 import {Provider,useApp} from './state';
 import Scene from './Scene';
+import LoadingSplash from './LoadingSplash';
+import Intro from './Intro';
 import Command from './features/Command';
 import {Efficiency,Failures,Simulator} from './features/Labs';
 import {Topology,Trace} from './features/Trace';
@@ -20,7 +22,14 @@ function Hero(){const {decisions}=useApp(),[i,set]=useState(0);useEffect(()=>{co
  <p className="font-mono text-xs border-t border-line mt-6 pt-3 text-mute">Simulated telemetry: {d.id} to {d.model?.name??'unrouted'}, {d.latency} ms{d.verified?', verified':''}</p></div></main>}
 function Shell(){const loc=useLocation();return <><header className="h-auto min-h-[70px] flex flex-wrap items-center justify-between gap-3 px-5 py-3 border-b border-line"><Logo/><nav className="flex overflow-x-auto max-w-full">{NAV.map(([to,n,I])=><NavLink key={to} to={to} className={({isActive})=>`flex items-center gap-2 px-3 py-2 text-sm border-b-2 ${isActive?'border-lime text-white':'border-transparent'}`}><I size={15}/>{n}</NavLink>)}</nav><span className="font-mono text-xs text-mute">Simulated data</span></header>
  <AnimatePresence mode="wait"><motion.div key={loc.pathname} initial={{opacity:0,y:8}} animate={{opacity:1,y:0}} exit={{opacity:0}} transition={{duration:.18}} className={loc.pathname==='/'?'':'p-4 md:p-8 max-w-7xl mx-auto'}>
- <Routes location={loc}><Route path="/" element={<Hero/>}/><Route path="/command" element={<Command/>}/><Route path="/playground" element={<Playground/>}/><Route path="/topology" element={<Topology/>}/><Route path="/trace" element={<Trace/>}/><Route path="/simulator" element={<Simulator/>}/><Route path="/failures" element={<Failures/>}/><Route path="/efficiency" element={<Efficiency/>}/><Route path="*" element={<Navigate to="/"/>}/></Routes></motion.div></AnimatePresence>
- <motion.div aria-hidden className="fixed inset-0 bg-ink z-50 pointer-events-none grid place-items-center font-mono text-lime" initial={{opacity:1}} animate={{opacity:0}} transition={{delay:1,duration:.3}}><svg width="96" height="96" viewBox="0 0 30 30" fill="none" stroke="#C6FF4D" strokeWidth="1.5"><path className="logo" pathLength={1} d="M3 25V5h12l6 6-6 6H9m7 0 10 9"/></svg></motion.div></>}
+ <Routes location={loc}><Route path="/" element={<Hero/>}/><Route path="/command" element={<Command/>}/><Route path="/playground" element={<Playground/>}/><Route path="/topology" element={<Topology/>}/><Route path="/trace" element={<Trace/>}/><Route path="/simulator" element={<Simulator/>}/><Route path="/failures" element={<Failures/>}/><Route path="/efficiency" element={<Efficiency/>}/><Route path="*" element={<Navigate to="/"/>}/></Routes></motion.div></AnimatePresence></>}
 class Guard extends Component<{children:ReactNode},{failed:boolean}>{state={failed:false};static getDerivedStateFromError(){return{failed:true}}render(){return this.state.failed?<div role="alert" className="p-8"><h2>This view stopped working</h2><button className="btn" onClick={()=>{location.hash='#/';location.reload()}}>Reload ProofRoute</button></div>:this.props.children}}
-createRoot(document.getElementById('root')!).render(<MotionConfig reducedMotion="user"><HashRouter><Guard><Provider><Shell/></Provider></Guard></HashRouter></MotionConfig>);
+// Three stages, once per page load: boot, story, application.
+function Root(){const [stage,setStage]=useState<'boot'|'story'|'app'>('boot'),[done]=useState(()=>()=>setStage('story'));
+ const enter=()=>{location.hash='#/command';scrollTo(0,0);setStage('app')};
+ return <Guard><Provider><AnimatePresence mode="wait">
+  {stage==='boot'?<motion.div key="boot" exit={{opacity:0,scale:1.04}} transition={{duration:.6}}><LoadingSplash onDone={done}/></motion.div>
+  :stage==='story'?<motion.div key="story" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0,scale:1.08}} transition={{duration:.7}}><Intro onEnter={enter}/></motion.div>
+  :<motion.div key="app" initial={{opacity:0}} animate={{opacity:1}} transition={{duration:.6}}><HashRouter><Shell/></HashRouter></motion.div>}
+ </AnimatePresence></Provider></Guard>}
+createRoot(document.getElementById('root')!).render(<MotionConfig reducedMotion="user"><Root/></MotionConfig>);

@@ -26,6 +26,8 @@ To route through the backend, in a second terminal:
 Then start the frontend with `VITE_API_URL=http://localhost:8000 npm run dev`.
 On PowerShell: `$env:VITE_API_URL="http://localhost:8000"; npm run dev`.
 
+A full-screen boot animation (`frontend/src/LoadingSplash.tsx`) plays once per page load for 8 seconds, followed by a scroll-driven introduction (`Intro.tsx`, skippable) that leads into the Command Centre. Their values are simulated or demo unless labelled measured.
+
 ## Live models
 Set these in the backend terminal. The backend does not read `.env` files by itself. Never put keys in a `VITE_*` variable, which is public.
 
