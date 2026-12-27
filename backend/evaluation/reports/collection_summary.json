@@ -1,0 +1,64 @@
+{
+ "generated": "2026-12-27",
+ "total_records": 300,
+ "evidence_records": 150,
+ "contradiction_records": 150,
+ "real_sourced_records": 23,
+ "derived_examples": 277,
+ "synthetically_altered_contradiction_cases": 94,
+ "awaiting_human_review": 300,
+ "human_verified_ground_truth": 0,
+ "incomplete_records": 10,
+ "incomplete_reasons": {
+  "evidence_inaccessible_no_passage": 10
+ },
+ "structurally_complete_candidates": 290,
+ "unique_source_documents": 33,
+ "source_documents_by_type": {
+  "dataset": 8,
+  "primary": 14,
+  "secondary": 8,
+  "research_paper": 1,
+  "government": 2
+ },
+ "domain": {
+  "evidence": {
+   "climate": 32,
+   "demographics": 30,
+   "economy": 40,
+   "energy": 22,
+   "health": 24,
+   "monetary": 2
+  },
+  "contradiction": {
+   "climate": 55,
+   "demographics": 60,
+   "economy": 24,
+   "health": 9,
+   "monetary": 2
+  }
+ },
+ "proposed_label": {
+  "evidence": {
+   "CONTRADICTED": 30,
+   "PARTIALLY_SUPPORTED": 30,
+   "SUPPORTED": 30,
+   "UNSUPPORTED": 30,
+   "UNVERIFIABLE": 30
+  },
+  "contradiction": {
+   "AGREE": 35,
+   "Contextual disagreement": 19,
+   "Date and timeline contradiction": 19,
+   "Entity contradiction": 19,
+   "Factual contradiction": 19,
+   "Logical contradiction": 19,
+   "Numerical contradiction": 20
+  }
+ },
+ "unverifiable_types": {
+  "EVIDENCE_DOES_NOT_EXIST_YET": 20,
+  "EVIDENCE_INACCESSIBLE": 10
+ },
+ "validation_errors": []
+}

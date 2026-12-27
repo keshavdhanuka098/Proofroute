@@ -1,0 +1,72 @@
+[
+ {
+  "url": "https://api.worldbank.org/v2/country/IND/indicator/SP.POP.TOTL?format=json",
+  "claim": "World Bank data show India's population grew in 2023.",
+  "domain": "demographics",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ },
+ {
+  "url": "https://api.worldbank.org/v2/country/BRA/indicator/NY.GDP.MKTP.CD?format=json",
+  "claim": "World Bank data put Brazil's 2023 GDP above US$2 trillion.",
+  "domain": "economy",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ },
+ {
+  "url": "https://api.worldbank.org/v2/country/NGA/indicator/SP.DYN.LE00.IN?format=json",
+  "claim": "Life expectancy at birth in Nigeria was below 60 years in 2021.",
+  "domain": "health",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ },
+ {
+  "url": "https://ghoapi.azureedge.net/api/WHOSIS_000001",
+  "claim": "WHO estimates that global life expectancy fell between 2019 and 2021.",
+  "domain": "health",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ },
+ {
+  "url": "https://ghoapi.azureedge.net/api/MDG_0000000020",
+  "claim": "WHO reports that India's TB incidence declined after 2015.",
+  "domain": "health",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ },
+ {
+  "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx",
+  "claim": "The RBI announced a liquidity measure in December 2026.",
+  "domain": "monetary",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ },
+ {
+  "url": "https://data.rbi.org.in/",
+  "claim": "RBI data show India's foreign exchange reserves rose during 2026.",
+  "domain": "monetary",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ },
+ {
+  "url": "https://mospi.gov.in/",
+  "claim": "MoSPI reported real GDP growth above 7% for April to June 2026.",
+  "domain": "economy",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ },
+ {
+  "url": "https://ourworldindata.org/co2-emissions",
+  "claim": "Global fossil CO2 emissions reached a record high in 2025.",
+  "domain": "climate",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ },
+ {
+  "url": "https://www.iea.org/reports/global-energy-review-2026",
+  "claim": "The IEA reported that global electricity demand grew in 2025.",
+  "domain": "energy",
+  "result": "URLError: <urlopen error [Errno -2] Name or service not known>",
+  "attempted_at": "2026-12-27T05:15:59+00:00"
+ }
+]
