@@ -1,0 +1,13 @@
+{
+ "source_id": "W01",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "10 facts on tuberculosis",
+ "url": "https://www.who.int/news-room/facts-in-pictures/detail/tuberculosis",
+ "page_date_shown": "2025-11-13",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "About one quarter of the world’s population is infected with tuberculosis (TB) bacteria.",
+ "tool_note": "Stored copy, retrieved_at 2026-12-22 15:29 UTC. Page date differs from dataset publication_date 2025-11-13.",
+ "collected": "2026-12-27"
+}

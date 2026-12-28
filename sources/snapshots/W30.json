@@ -1,0 +1,13 @@
+{
+ "source_id": "W30",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "Ministry of Finance (India)",
+ "title": "Press Release Page | Press Information Bureau (Economic Survey 2025-26 release)",
+ "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2219912",
+ "page_date_shown": "29 January 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "The Survey says the real GDP growth for FY27 is projected at 6.8-7.2 per cent",
+ "tool_note": "WebFetch gave no retrieved_at and no stored-copy label",
+ "collected": "2026-12-27"
+}

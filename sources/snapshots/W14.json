@@ -1,0 +1,13 @@
+{
+ "source_id": "W14",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "United Nations",
+ "title": "Nearly 15 million deaths directly or indirectly linked to COVID-19",
+ "url": "https://news.un.org/en/story/2022/05/1117582",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "The figure represents 9.5 million more deaths than those reported so far",
+ "tool_note": "First fetch refused (URL not on allowlist); fetched the cited URL after a WebSearch surfaced it.",
+ "collected": "2026-12-27"
+}

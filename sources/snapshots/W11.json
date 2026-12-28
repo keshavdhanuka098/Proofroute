@@ -1,0 +1,13 @@
+{
+ "source_id": "W11",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Uncontrolled high blood pressure puts over a billion people at risk",
+ "url": "https://www.who.int/news/item/23-09-2025-uncontrolled-high-blood-pressure-puts-over-a-billion-people-at-risk",
+ "page_date_shown": "2025-09-23",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "1.4 billion people lived with hypertension in 2024",
+ "tool_note": "Stored copy, retrieved_at 2026-12-27 05:46 UTC.",
+ "collected": "2026-12-27"
+}

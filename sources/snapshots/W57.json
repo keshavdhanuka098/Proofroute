@@ -1,0 +1,13 @@
+{
+ "source_id": "W57",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "World Bank",
+ "title": "India remains among the fastest-growing economies (press release)",
+ "url": "https://www.worldbank.org/en/news/press-release/2026/04/09/india-remains-among-the-fastest-growing-economies",
+ "page_date_shown": "April 9, 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Growth in India is projected at 6.6% in FY27.",
+ "tool_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-12-12 02:21 UTC (stored copy)",
+ "collected": "2026-12-27"
+}

@@ -1,0 +1,253 @@
+{
+ "records": [
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_10",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+   "page_date": "Oct 07, 2026",
+   "excerpt": "by 25 bps to 5.50 per cent",
+   "metric": "repo_rate",
+   "value": "5.50 (increase of 25 bps)",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-25 20:51 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_10",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+   "page_date": "Oct 07, 2026",
+   "excerpt": "real GDP growth for 2026-27 is projected at 7.1 per cent",
+   "metric": "gdp_growth_2026_27",
+   "value": "7.1",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-25 20:51 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_10",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+   "page_date": "Oct 07, 2026",
+   "excerpt": "CPI inflation is projected to be 5.2 per cent for 2026-27.",
+   "metric": "cpi_2026_27",
+   "value": "5.2",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-25 20:51 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_08",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63287",
+   "page_date": "Aug 05, 2026",
+   "excerpt": "unchanged at 5.25 per cent.",
+   "metric": "repo_rate",
+   "value": "5.25",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-23 07:33 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_08",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63287",
+   "page_date": "Aug 05, 2026",
+   "excerpt": "real GDP growth for 2026-27 is projected at 6.7 per cent, with Q1 at 7.0 per cent",
+   "metric": "gdp_growth_2026_27",
+   "value": "6.7",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-23 07:33 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_08",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63287",
+   "page_date": "Aug 05, 2026",
+   "excerpt": "CPI inflation for 2026-27 is projected to be 5.0 per cent with Q2 at 4.7 per cent",
+   "metric": "cpi_2026_27",
+   "value": "5.0",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-23 07:33 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_minutes_2026_08",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63403",
+   "page_date": "Aug 19, 2026 (Minutes of MPC meeting Aug 3-5)",
+   "excerpt": "real GDP growth for 2026-27 is projected at 6.7 per cent,",
+   "metric": "gdp_growth_2026_27",
+   "value": "6.7",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-23 07:26 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_minutes_2026_08",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63403",
+   "page_date": "Aug 19, 2026 (Minutes of MPC meeting Aug 3-5)",
+   "excerpt": "CPI inflation for 2026-27 is projected to be 5.0 per cent",
+   "metric": "cpi_2026_27",
+   "value": "5.0",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-23 07:26 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_06",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62864",
+   "page_date": "Jun 05, 2026",
+   "excerpt": "unchanged at 5.25 per cent",
+   "metric": "repo_rate",
+   "value": "5.25",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at not given by tool"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_06",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62864",
+   "page_date": "Jun 05, 2026",
+   "excerpt": "real GDP growth for 2026-27 is projected at 6.6 per cent",
+   "metric": "gdp_growth_2026_27",
+   "value": "6.6",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at not given by tool"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_06",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62864",
+   "page_date": "Jun 05, 2026",
+   "excerpt": "CPI inflation for 2026-27 is projected to be at 5.1 per cent",
+   "metric": "cpi_2026_27",
+   "value": "5.1",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at not given by tool"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_06_fs",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=62863",
+   "page_date": "Jun 05, 2026",
+   "excerpt": "keep the policy repo rate under the liquidity adjustment facility (LAF) unchanged at 5.25 per cent.",
+   "metric": "repo_rate",
+   "value": "5.25",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-27 10:17 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_bulletin_24238",
+   "title": "RBI Bulletin | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=24238",
+   "page_date": "Jun 22, 2026 (Bulletin; content Governor's Statement Jun 05, 2026)",
+   "excerpt": "real GDP growth for 2026-27 is projected at 6.6 per cent.",
+   "metric": "gdp_growth_2026_27",
+   "value": "6.6",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 05:18 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_bulletin_24238",
+   "title": "RBI Bulletin | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=24238",
+   "page_date": "Jun 22, 2026 (Bulletin; content Governor's Statement Jun 05, 2026)",
+   "excerpt": "CPI inflation for 2026-27 is projected to be at 5.1 per cent.",
+   "metric": "cpi_2026_27",
+   "value": "5.1",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 05:18 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_04",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62514",
+   "page_date": "Apr 08, 2026",
+   "excerpt": "unchanged at 5.25 per cent.",
+   "metric": "repo_rate",
+   "value": "5.25",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 04:35 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_04",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62514",
+   "page_date": "Apr 08, 2026",
+   "excerpt": "real GDP growth for 2026-27 is projected at 6.9 per cent, with Q1 at 6.8 per cent",
+   "metric": "gdp_growth_2026_27",
+   "value": "6.9",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 04:35 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_04",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62514",
+   "page_date": "Apr 08, 2026",
+   "excerpt": "CPI inflation for 2026-27 is projected to be at 4.6 per cent with Q1 at 4.0 per cent",
+   "metric": "cpi_2026_27",
+   "value": "4.6",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 04:35 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_02",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62170",
+   "page_date": "Feb 06, 2026",
+   "excerpt": "the MPC voted unanimously to keep the policy repo rate unchanged at 5.25 per cent",
+   "metric": "repo_rate",
+   "value": "5.25",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-20 16:55 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_02",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62170",
+   "page_date": "Feb 06, 2026",
+   "excerpt": "real GDP growth projections for Q1:2026-27 and Q2 are revised upwards to 6.9 per cent and 7.0 per cent, respectively.",
+   "metric": "gdp_growth_q1_q2_2026_27",
+   "value": "6.9 / 7.0",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-20 16:55 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_mpc_2026_02",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62170",
+   "page_date": "Feb 06, 2026",
+   "excerpt": "CPI inflation for Q1:2026-27 and Q2 are projected at 4.0 per cent and 4.2 per cent, respectively.",
+   "metric": "cpi_q1_q2_2026_27",
+   "value": "4.0 / 4.2",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-20 16:55 UTC"
+  },
+  {
+   "org": "RBI",
+   "source_key": "rbi_2026_02_62261",
+   "title": "Press Releases | Official Website of Reserve Bank of India",
+   "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62261",
+   "page_date": "Feb 20, 2026",
+   "excerpt": "the policy repo rate under the liquidity adjustment facility (LAF) unchanged at 5.25 per cent.",
+   "metric": "repo_rate",
+   "value": "5.25",
+   "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 17:18 UTC"
+  }
+ ],
+ "failed": [
+  {
+   "item": "Dec 2025 MPC statement",
+   "reason": "not attempted; Feb-Oct 2026 gave 5 meetings"
+  },
+  {
+   "item": "Dec 2026 MPC statement",
+   "reason": "not searched/found"
+  },
+  {
+   "item": "Annual Report / FSR",
+   "reason": "not reached; Bulletin 24238 used as overlap doc"
+  },
+  {
+   "item": "https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=24103",
+   "reason": "surfaced by search, not fetched"
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "rb14": {
+  "org": "RBI",
+  "source_key": "rbi_mpc_2026_04",
+  "title": "Press Releases | Official Website of Reserve Bank of India",
+  "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62514",
+  "page_date": "Apr 08, 2026",
+  "excerpt": "unchanged at 5.25 per cent.",
+  "metric": "repo_rate",
+  "value": "5.25",
+  "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 04:35 UTC"
+ },
+ "rb16": {
+  "org": "RBI",
+  "source_key": "rbi_mpc_2026_04",
+  "title": "Press Releases | Official Website of Reserve Bank of India",
+  "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62514",
+  "page_date": "Apr 08, 2026",
+  "excerpt": "CPI inflation for 2026-27 is projected to be at 4.6 per cent with Q1 at 4.0 per cent",
+  "metric": "cpi_2026_27",
+  "value": "4.6",
+  "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 04:35 UTC"
+ },
+ "rb18": {
+  "org": "RBI",
+  "source_key": "rbi_mpc_2026_02",
+  "title": "Press Releases | Official Website of Reserve Bank of India",
+  "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62170",
+  "page_date": "Feb 06, 2026",
+  "excerpt": "real GDP growth projections for Q1:2026-27 and Q2 are revised upwards to 6.9 per cent and 7.0 per cent, respectively.",
+  "metric": "gdp_growth_q1_q2_2026_27",
+  "value": "6.9 / 7.0",
+  "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-20 16:55 UTC"
+ },
+ "rb19": {
+  "org": "RBI",
+  "source_key": "rbi_mpc_2026_02",
+  "title": "Press Releases | Official Website of Reserve Bank of India",
+  "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62170",
+  "page_date": "Feb 06, 2026",
+  "excerpt": "CPI inflation for Q1:2026-27 and Q2 are projected at 4.0 per cent and 4.2 per cent, respectively.",
+  "metric": "cpi_q1_q2_2026_27",
+  "value": "4.0 / 4.2",
+  "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-20 16:55 UTC"
+ },
+ "rb20": {
+  "org": "RBI",
+  "source_key": "rbi_2026_02_62261",
+  "title": "Press Releases | Official Website of Reserve Bank of India",
+  "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62261",
+  "page_date": "Feb 20, 2026",
+  "excerpt": "the policy repo rate under the liquidity adjustment facility (LAF) unchanged at 5.25 per cent.",
+  "metric": "repo_rate",
+  "value": "5.25",
+  "fetch_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 17:18 UTC"
+ },
+ "wb08": {
+  "org": "World Bank",
+  "source_key": "wb_poverty_update_fall2025",
+  "title": "Poverty & Inequality Update, Fall 2025",
+  "url": "https://thedocs.worldbank.org/en/doc/229ff18129687a785f08af7cfb28e5e1-0350012025/original/WBG-Poverty-and-Inequality-Update-Fall-2025.pdf",
+  "page_date": "October 2025",
+  "excerpt": "declined from around 2.3 billion to around 831 million.",
+  "metric": "People in extreme poverty worldwide, 2025 (fragment of sentence: 'From 1990 to 2025, the total number of people worldwide living in extreme poverty')",
+  "value": "~831 million",
+  "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-10-25 17:04 UTC (stored copy)"
+ },
+ "wh08": {
+  "org": "WHO",
+  "source_key": "who_ambient_air_factsheet",
+  "title": "Ambient (outdoor) air quality and health",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+  "page_date": "23 December 2026",
+  "excerpt": "Ambient (outdoor) air pollution is estimated to have caused 4.5 million premature deaths worldwide in 2023.",
+  "metric": "premature deaths from ambient air pollution, 2023",
+  "value": "4.5 million",
+  "fetch_note": "stored copy; retrieved_at 2026-12-27 09:21 UTC"
+ },
+ "wh09": {
+  "org": "WHO",
+  "source_key": "who_cervical_factsheet",
+  "title": "Cervical cancer",
+  "url": "https://www.who.int/news-room/fact-sheets/detail/Cervical-Cancer",
+  "page_date": "10 November 2026",
+  "excerpt": "with around 604 000 new cases and around 280 000 deaths in 2024.",
+  "metric": "global cervical cancer new cases and deaths, 2024",
+  "value": "604 000 cases; 280 000 deaths",
+  "fetch_note": "stored copy; retrieved_at 2026-12-26 21:35 UTC"
+ },
+ "wh10": {
+  "org": "WHO",
+  "source_key": "who_hiv_info_sheet_2026",
+  "title": "HIV statistics, globally and by WHO region, July 2026",
+  "url": "https://cdn.who.int/media/docs/default-source/hq-hiv-hepatitis-and-stis-library/hiv_information_sheet_july2026.pdf",
+  "page_date": "July 2026",
+  "excerpt": "An estimated 41.0 million (95% uncertainty interval (UI): 35.3–47.5 million) people were living with HIV",
+  "metric": "people living with HIV, end of 2025",
+  "value": "41.0 million",
+  "fetch_note": "stored copy; retrieved_at 2026-12-25 23:59 UTC"
+ },
+ "wh11": {
+  "org": "WHO",
+  "source_key": "who_hiv_info_sheet_2026_new",
+  "title": "HIV statistics, globally and by WHO region, July 2026",
+  "url": "https://cdn.who.int/media/docs/default-source/hq-hiv-hepatitis-and-stis-library/hiv_information_sheet_july2026.pdf",
+  "page_date": "July 2026",
+  "excerpt": "1.2 million (95% UI: 0.95–1.7 million) people acquired HIV in 2025",
+  "metric": "new HIV infections, 2025",
+  "value": "1.2 million",
+  "fetch_note": "stored copy; retrieved_at 2026-12-25 23:59 UTC"
+ },
+ "go00": {
+  "org": "MoSPI",
+  "source_key": "mospi_gdp_q2_fy27",
+  "title": "Press Note on Quarterly Estimates of Gross Domestic Product for the Second Quarter (July-September) of 2026-27",
+  "url": "https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf",
+  "page_date": "30 November 2026",
+  "excerpt": "Real GDP has been estimated to grow by 7.9% in Q2 of FY 2026-27",
+  "metric": "Real GDP growth, Q2 FY2026-27 (yoy)",
+  "value": "7.9%",
+  "fetch_note": "WebFetch gave no retrieved_at and no stored-copy label"
+ },
+ "go07": {
+  "org": "BLS",
+  "source_key": "bls_cpi_jul2026",
+  "title": "Consumer Price Index News Release - 2026 M07 Results (CONSUMER PRICE INDEX - JULY 2026)",
+  "url": "https://www.bls.gov/news.release/archives/cpi_08122026.htm",
+  "page_date": "August 12, 2026",
+  "excerpt": "Over the last 12 months, the all items index increased 3.4 percent before seasonal adjustment.",
+  "metric": "US CPI-U all items, 12-month change, Jul 2026",
+  "value": "3.4%",
+  "fetch_note": "Tool said stored copy; retrieved_at 2026-12-27 01:43 UTC"
+ }
+}

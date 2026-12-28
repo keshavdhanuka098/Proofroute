@@ -1,0 +1,13 @@
+{
+ "source_id": "W69",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "WHO tobacco trends report: 1 in 5 adults still addicted to tobacco",
+ "url": "https://www.who.int/news/item/06-10-2025-who-tobacco-trends-report-1-in-5-adults-still-addicted-to-tobacco",
+ "page_date_shown": "6 October 2025",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "A new WHO global report shows the number of tobacco users has dropped from 1.38 billion in 2000 to 1.2 billion in 2024.",
+ "tool_note": "stored copy; retrieved_at 2026-12-26 16:37 UTC",
+ "collected": "2026-12-27"
+}

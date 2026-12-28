@@ -1,0 +1,13 @@
+{
+ "source_id": "W53",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "RBI",
+ "title": "RBI Bulletin | Official Website of Reserve Bank of India",
+ "url": "https://rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=24238",
+ "page_date_shown": "Jun 22, 2026 (Bulletin; content Governor's Statement Jun 05, 2026)",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "real GDP growth for 2026-27 is projected at 6.6 per cent.",
+ "tool_note": "WebFetch answer (summarizer output, not raw page text); tool tagged 'stored copy'; retrieved_at 2026-12-22 05:18 UTC",
+ "collected": "2026-12-27"
+}

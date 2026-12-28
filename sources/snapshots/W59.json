@@ -1,0 +1,13 @@
+{
+ "source_id": "W59",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "World Bank",
+ "title": "India Development Update - October 2026",
+ "url": "https://www.worldbank.org/en/news/press-release/2026/10/06/india-development-update-oct-2026",
+ "page_date_shown": "October 6, 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "India's economy is projected to grow at 7.1% in FY27 supported by robust domestic demand and strong exports",
+ "tool_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-12-26 06:35 UTC (stored copy)",
+ "collected": "2026-12-27"
+}

@@ -1,0 +1,13 @@
+{
+ "source_id": "W62",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "World Bank",
+ "title": "Middle East Conflict Sends Global Growth to Lowest Rate Since COVID-19 (GEP June 2026 press release)",
+ "url": "https://www.worldbank.org/en/news/press-release/2026/06/11/global-economic-prospects-june-2026-press-release",
+ "page_date_shown": "June 11, 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Global growth is forecast to slow to 2.5% in 2026, down from 2.9% in 2025.",
+ "tool_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-12-21 03:32 UTC (stored copy)",
+ "collected": "2026-12-27"
+}

@@ -1,0 +1,13 @@
+{
+ "source_id": "W38",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "PIB Fact Check (via news outlet)",
+ "title": "Fack Check: Centre giving free mobile recharge to school-going children? Key details here",
+ "url": "https://www.thestatesman.com/india/fack-check-centre-giving-free-mobile-recharge-to-school-going-children-key-details-here-1503587974.html",
+ "page_date_shown": "Thursday, April 30 (year not shown)",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "No such announcement has been made by Prime Minister @narendramodi or the central government.",
+ "tool_note": "WebFetch tool answer; claim text is the news outlet's report of a viral message, not the original message. Claim asserts a government announcement of free recharge; PIB denies any such announcement by PM or central government. Same subject and actor, no scope difference. Year not shown on page.",
+ "collected": "2026-12-27"
+}

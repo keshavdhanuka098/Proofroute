@@ -1,0 +1,13 @@
+{
+ "source_id": "W34",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "CDC",
+ "title": "Mortality in the United States, 2024 (NCHS Data Brief No. 548)",
+ "url": "https://www.cdc.gov/nchs/products/databriefs/db548.htm",
+ "page_date_shown": "01/29/2026 (reviewed January 29, 2026)",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Life expectancy for the U.S. population was 79.0 years in 2024, an increase of 0.6 year from 2023.",
+ "tool_note": "Tool said stored copy; retrieved_at 2026-12-27 05:33 UTC",
+ "collected": "2026-12-27"
+}

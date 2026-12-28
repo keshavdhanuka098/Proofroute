@@ -1,0 +1,13 @@
+{
+ "source_id": "W63",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "World Bank",
+ "title": "Global Economic Prospects, June 2026 - Chapter 1 Highlights",
+ "url": "https://thedocs.worldbank.org/en/doc/2b672b3b0415d6b66c45b66579db4ef5-0050012026/related/GEP-Jun-2026-Chapter-1-Highlights.pdf",
+ "page_date_shown": "not stated on page",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Global growth is expected to slow to 2.5 percent in 2026, weaker than previous forecasts,",
+ "tool_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-10-26 21:12 UTC (stored copy)",
+ "collected": "2026-12-27"
+}

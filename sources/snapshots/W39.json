@@ -1,0 +1,13 @@
+{
+ "source_id": "W39",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "News outlet (reported viral claim)",
+ "title": "Govt Is Reading Your WhatsApp Messages? The Truth Behind the Viral Triple Tick Claim: PIB Fact Check",
+ "url": "https://www.goodreturns.in/news/govt-is-reading-your-whatsapp-messages-the-truth-behind-the-viral-triple-tick-claim-pib-fact-check-1447075.html",
+ "page_date_shown": "Sunday, August 3, 2025, 12:35 IST",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "says that the Indian government has issued new WhatsApp monitoring guidelines.",
+ "tool_note": "WebFetch tool answer; claim text is the news outlet's report of a viral message, not the original message. Government issued guidelines vs government released no such guidelines. Direct polarity contradiction on the same act. Claim text was truncated by the fetch tool.",
+ "collected": "2026-12-27"
+}

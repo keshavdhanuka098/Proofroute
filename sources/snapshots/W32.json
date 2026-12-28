@@ -1,0 +1,13 @@
+{
+ "source_id": "W32",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "BLS",
+ "title": "The Employment Situation — October 2026",
+ "url": "https://www.dol.gov/newsroom/economicdata/empsit_11062026.pdf",
+ "page_date_shown": "November 6, 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "the unemployment rate changed little at 4.1 percent",
+ "tool_note": "WebFetch gave no retrieved_at and no stored-copy label",
+ "collected": "2026-12-27"
+}

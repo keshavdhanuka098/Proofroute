@@ -1,0 +1,13 @@
+{
+ "source_id": "W28",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "MoSPI",
+ "title": "Press Release of Consumer Price Index on Base 2024=100 for November, 2026",
+ "url": "https://www.mospi.gov.in/uploads/latestReleases/latest_release_1797244360891_8394876e-f412-48b4-b0b5-0ebbf643aa45_Press_Release_of_CPI_for_November_2026.pdf",
+ "page_date_shown": "14 December 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Retail inflation based on Consumer Price Index in November, 2026 is 6.17%",
+ "tool_note": "WebFetch gave no retrieved_at and no stored-copy label",
+ "collected": "2026-12-27"
+}

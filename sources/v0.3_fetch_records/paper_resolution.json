@@ -1,0 +1,247 @@
+{
+ "EV-153": {
+  "title": "Mental Health, Substance Use, and Suicidal Ideation During the COVID-19 Pandemic - United States, June 24-30, 2020",
+  "doi": "10.15585/mmwr.mm6932a1",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/32790653/",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PubMed page"
+ },
+ "EV-155": {
+  "title": "SARS-CoV-2 viral load is associated with increased disease severity and mortality",
+  "doi": "10.1038/s41467-020-19057-5",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/33127906/",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PubMed page"
+ },
+ "EV-156": {
+  "title": "Quantifying bias of COVID-19 prevalence and severity estimates in Wuhan, China that depend on reported cases in international travelers",
+  "doi": "10.1101/2020.02.13.20022707",
+  "url": "https://doi.org/10.1101/2020.02.13.20022707",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "medRxiv preprint version"
+ },
+ "EV-158": {
+  "title": "Clofazimine is a broad-spectrum coronavirus inhibitor that antagonizes SARS-CoV-2 replication in primary human cell culture and hamsters",
+  "doi": "10.21203/rs.3.rs-86169/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-86169/v1",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "Research Square preprint (PMC7553155); published Nature version has different title"
+ },
+ "EV-160": {
+  "title": "Virological assessment of hospitalized patients with COVID-2019",
+  "doi": "10.1038/s41586-020-2196-x",
+  "url": "https://doi.org/10.1038/s41586-020-2196-x",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "IDEAS/RePEc page"
+ },
+ "EV-164": {
+  "title": "A modelling framework to assess the likely effectiveness of facemasks in combination with ‘lock-down’ in managing the COVID-19 pandemic",
+  "doi": "10.1098/rspa.2020.0376",
+  "url": "https://doi.org/10.1098/rspa.2020.0376",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7428039; fetch summary paraphrased title, search listing shows exact title"
+ },
+ "EV-169": {
+  "title": "Peripheral immunophenotypes in children with multisystem inflammatory syndrome associated with SARS-CoV-2 infection",
+  "doi": "10.1038/s41591-020-1054-6",
+  "url": "https://doi.org/10.1038/s41591-020-1054-6",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "doi.org fetch"
+ },
+ "EV-177": {
+  "title": "Respiratory virus shedding in exhaled breath and efficacy of face masks",
+  "doi": "10.1038/s41591-020-0843-2",
+  "url": "https://doi.org/10.1038/s41591-020-0843-2",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC8238571"
+ },
+ "EV-182": {
+  "title": "Association of Intensive Care Unit Patient Load and Demand With Mortality Rates in US Department of Veterans Affairs Hospitals During the COVID-19 Pandemic",
+  "doi": "10.1001/jamanetworkopen.2020.34266",
+  "url": "https://doi.org/10.1001/jamanetworkopen.2020.34266",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7816100"
+ },
+ "EV-185": {
+  "title": "Transmission of COVID-19 virus by droplets and aerosols: A critical review on the unresolved dichotomy",
+  "doi": "10.1016/j.envres.2020.109819",
+  "url": "https://doi.org/10.1016/j.envres.2020.109819",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PubMed 32569870"
+ },
+ "EV-188": {
+  "title": "COVID-19: in the footsteps of Ernest Shackleton",
+  "doi": "10.1136/thoraxjnl-2020-215091",
+  "url": "https://doi.org/10.1136/thoraxjnl-2020-215091",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "ebusca PubMed record"
+ },
+ "EV-191": {
+  "title": "Severe Outcomes Among Patients with Coronavirus Disease 2019 (COVID-19) - United States, February 12-March 16, 2020",
+  "doi": "10.15585/mmwr.mm6912e2",
+  "url": "https://doi.org/10.15585/mmwr.mm6912e2",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7725513"
+ },
+ "EV-193": {
+  "title": "Structural Basis for Potent Neutralization of Betacoronaviruses by Single-Domain Camelid Antibodies",
+  "doi": "10.1016/j.cell.2020.04.031",
+  "url": "https://doi.org/10.1016/j.cell.2020.04.031",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7199733"
+ },
+ "EV-195": {
+  "title": "Temporal dynamics in viral shedding and transmissibility of COVID-19",
+  "doi": "10.1101/2020.03.15.20036707",
+  "url": "https://doi.org/10.1101/2020.03.15.20036707",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "medRxiv preprint version"
+ },
+ "EV-201": {
+  "title": "Persistence of Severe Acute Respiratory Syndrome Coronavirus 2 in Aerosol Suspensions",
+  "doi": "10.3201/eid2609.201806",
+  "url": "https://doi.org/10.3201/eid2609.201806",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7454081"
+ },
+ "EV-203": {
+  "title": "Autoantibodies against type I IFNs in patients with life-threatening COVID-19",
+  "doi": "10.1126/science.abd4585",
+  "url": "https://doi.org/10.1126/science.abd4585",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7857397"
+ },
+ "EV-204": {
+  "title": "Three-quarters attack rate of SARS-CoV-2 in the Brazilian Amazon during a largely unmitigated epidemic",
+  "doi": "10.1126/science.abe9728",
+  "url": "https://doi.org/10.1126/science.abe9728",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7857406"
+ },
+ "EV-206": {
+  "title": "SARS-CoV-2 infection induces robust, neutralizing antibody responses that are stable for at least three months",
+  "doi": "10.1101/2020.07.14.20151126",
+  "url": "https://doi.org/10.1101/2020.07.14.20151126",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "medRxiv v1 full text title matches; DOI taken from fetched URL path (not printed in text). Published Science version has different title"
+ },
+ "EV-208": {
+  "title": "Identification of natural compounds with antiviral activities against SARS-associated coronavirus",
+  "doi": "10.1016/j.antiviral.2005.02.007",
+  "url": "https://doi.org/10.1016/j.antiviral.2005.02.007",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7114104"
+ },
+ "EV-211": {
+  "title": "SARS-CoV-2 neutralizing serum antibodies in cats: a serological investigation",
+  "doi": null,
+  "url": null,
+  "status": "NOT_FOUND",
+  "note": "Fetch of bioRxiv page returned no title/DOI; not confirmed"
+ },
+ "EV-215": {
+  "title": "An orally bioavailable broad-spectrum antiviral inhibits SARS-CoV-2 in human airway epithelial cell cultures and multiple coronaviruses in mice",
+  "doi": "10.1126/scitranslmed.abb5883",
+  "url": "https://doi.org/10.1126/scitranslmed.abb5883",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7164393; fetch summary paraphrased title, search listing shows exact title"
+ },
+ "EV-219": {
+  "title": "Effects of hypertension, diabetes and coronary heart disease on COVID-19 diseases severity: a systematic review and meta-analysis",
+  "doi": "10.1101/2020.03.25.20043133",
+  "url": "https://doi.org/10.1101/2020.03.25.20043133",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "medRxiv preprint; fetch summary paraphrased title, search listing shows exact title"
+ },
+ "EV-223": {
+  "title": "Pre-clinical studies of a recombinant adenoviral mucosal vaccine to prevent SARS-CoV-2 infection",
+  "doi": "10.1101/2020.09.04.283853",
+  "url": "https://doi.org/10.1101/2020.09.04.283853",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "bioRxiv preprint via sciety"
+ },
+ "EV-224": {
+  "title": "Epidemiology and transmission of COVID-19 in 391 cases and 1286 of their close contacts in Shenzhen, China: a retrospective cohort study",
+  "doi": "10.1016/S1473-3099(20)30287-5",
+  "url": "https://doi.org/10.1016/S1473-3099(20)30287-5",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7185944"
+ },
+ "EV-228": {
+  "title": "Coronavirus Disease 2019 in Children - United States, February 12-April 2, 2020",
+  "doi": "10.15585/mmwr.mm6914e4",
+  "url": "https://doi.org/10.15585/mmwr.mm6914e4",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7147903"
+ },
+ "EV-234": {
+  "title": "Closed environments facilitate secondary transmission of coronavirus disease 2019 (COVID-19)",
+  "doi": null,
+  "url": null,
+  "status": "NOT_FOUND",
+  "note": "Fetched medRxiv page lacked title/DOI; not confirmed"
+ },
+ "EV-235": {
+  "title": "Characteristics, outcomes, and mortality amongst 133,589 patients with prevalent autoimmune diseases diagnosed with, and 48,418 hospitalised for COVID-19: a multinational distributed network cohort analysis",
+  "doi": "10.1101/2020.11.24.20236802",
+  "url": "https://doi.org/10.1101/2020.11.24.20236802",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7709171 (medRxiv preprint version); title prefix confirmed, remainder paraphrased"
+ },
+ "EV-236": {
+  "title": "Differential Effects of Intervention Timing on COVID-19 Spread in the United States",
+  "doi": "10.1101/2020.05.15.20103655",
+  "url": "https://doi.org/10.1101/2020.05.15.20103655",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "medRxiv preprint version"
+ },
+ "EV-239": {
+  "title": "Interferon-β-1a Inhibition of Severe Acute Respiratory Syndrome–Coronavirus 2 In Vitro When Administered After Virus Infection",
+  "doi": "10.1093/infdis/jiaa350",
+  "url": "https://doi.org/10.1093/infdis/jiaa350",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "CORD-19 text copy"
+ },
+ "EV-241": {
+  "title": "An evidence review of face masks against COVID-19",
+  "doi": "10.1073/pnas.2014564118",
+  "url": "https://doi.org/10.1073/pnas.2014564118",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7848583"
+ },
+ "EV-244": {
+  "title": "The effect of travel restrictions on the spread of the 2019 novel coronavirus (COVID-19) outbreak",
+  "doi": "10.1126/science.aba9757",
+  "url": "https://doi.org/10.1126/science.aba9757",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PubMed 32144116"
+ },
+ "EV-246": {
+  "title": "A human monoclonal antibody blocking SARS-CoV-2 infection",
+  "doi": "10.1038/s41467-020-16256-y",
+  "url": "https://doi.org/10.1038/s41467-020-16256-y",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7198537"
+ },
+ "EV-247": {
+  "title": "The effectiveness of interventions to reduce COVID-19 transmission in a large urban jail",
+  "doi": "10.1101/2020.06.16.20133280",
+  "url": "https://doi.org/10.1101/2020.06.16.20133280",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "medRxiv preprint version"
+ },
+ "EV-248": {
+  "title": "Immunogenicity and safety of a recombinant adenovirus type-5-vectored COVID-19 vaccine in healthy adults aged 18 years or older: a randomised, double-blind, placebo-controlled, phase 2 trial",
+  "doi": "10.1016/S0140-6736(20)31605-6",
+  "url": "https://doi.org/10.1016/S0140-6736(20)31605-6",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7836858; title prefix confirmed, remainder paraphrased"
+ },
+ "EV-249": {
+  "title": "Dynamics and significance of the antibody response to SARS-CoV-2 infection",
+  "doi": "10.1101/2020.07.18.20155374",
+  "url": "https://doi.org/10.1101/2020.07.18.20155374",
+  "status": "CONFIRMED_BY_FETCH_TOOL",
+  "note": "PMC7386524 (medRxiv preprint version)"
+ }
+}

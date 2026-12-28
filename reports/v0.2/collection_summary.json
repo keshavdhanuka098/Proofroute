@@ -1,0 +1,89 @@
+{
+ "version": "0.2",
+ "generated": "2026-12-27",
+ "total_records": 500,
+ "evidence_records": 250,
+ "contradiction_records": 250,
+ "by_data_class": {
+  "NATURAL_REAL_WORLD": {
+   "evidence": 42,
+   "contradiction": 42
+  },
+  "DERIVED_FROM_REAL_DATA": {
+   "evidence": 93,
+   "contradiction": 114
+  },
+  "SYNTHETICALLY_ALTERED": {
+   "evidence": 115,
+   "contradiction": 94
+  }
+ },
+ "new_natural_claims": 100,
+ "new_natural_pairs": 100,
+ "new_cases_domains": {
+  "health": 200
+ },
+ "new_from_government_rbi_worldbank_who": 0,
+ "natural_contradiction_assessment": {
+  "COMPATIBLE": 6,
+  "CONTEXT_DATE": 11,
+  "CONTEXT_DEFINITION": 2,
+  "CONTEXT_METHOD": 6,
+  "CONTEXT_SCOPE": 2,
+  "GENUINE": 15
+ },
+ "all_contradiction_assessment": {
+  "COMPATIBLE": 35,
+  "CONTEXT_DATE": 12,
+  "CONTEXT_DEFINITION": 6,
+  "CONTEXT_METHOD": 22,
+  "CONTEXT_SCOPE": 4,
+  "GENUINE": 171
+ },
+ "relabelled_from_v01": [
+  "CT-001",
+  "CT-002"
+ ],
+ "source_documents_in_registry": 38,
+ "source_documents_cited": 38,
+ "source_status_cited": {
+  "BYTE_VERIFIED_CORPUS_COPY": 5,
+  "BYTE_VERIFIED_PINNED_SNAPSHOT": 8,
+  "CONFIRMED_BY_FETCH_TOOL": 19,
+  "INACCESSIBLE": 4,
+  "NOT_FOUND": 1,
+  "TITLE_ONLY": 1
+ },
+ "record_passage_status": {
+  "NOT_VERIFIED": 10,
+  "NO_PASSAGE": 10,
+  "VERIFIED": 480
+ },
+ "pending_human_review": 500,
+ "human_annotations_collected": 0,
+ "human_verified_ground_truth": 0,
+ "incomplete_records": 10,
+ "proposed_label": {
+  "evidence": {
+   "CONTRADICTED": 32,
+   "PARTIALLY_SUPPORTED": 49,
+   "SUPPORTED": 81,
+   "UNSUPPORTED": 58,
+   "UNVERIFIABLE": 30
+  },
+  "contradiction": {
+   "AGREE": 35,
+   "Contextual disagreement": 44,
+   "Date and timeline contradiction": 19,
+   "Entity contradiction": 19,
+   "Factual contradiction": 65,
+   "Logical contradiction": 36,
+   "Numerical contradiction": 32
+  }
+ },
+ "validation": {
+  "errors": 0,
+  "unverified_snapshots": [],
+  "details": []
+ }
+}

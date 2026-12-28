@@ -1,0 +1,13 @@
+{
+ "source_id": "W17",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "The Weather Network",
+ "title": "2025 among Earth's warmest years on record, new reports say",
+ "url": "https://www.theweathernetwork.com/en/news/climate/impacts/2025-among-earths-warmest-years-on-record-new-reports-say?b=41",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "2025, the global surface air temperature was 1.47 C above the pre-industrial level",
+ "tool_note": "First fetch refused (URL not on allowlist); fetched the cited URL after a WebSearch surfaced it. Second fetch gave the wording with the year. Page title as fetched: '2025 extends Earth's streak of its hottest years, with the past 11 hitting record book', which differs from the search listing title.",
+ "collected": "2026-12-27"
+}

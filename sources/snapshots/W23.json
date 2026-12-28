@@ -1,0 +1,13 @@
+{
+ "source_id": "W23",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "Government of India (News On AIR)",
+ "title": "IMF raises India's GDP growth forecast to 7% for 2026-27",
+ "url": "https://newsonair.gov.in/imf-raises-indias-gdp-growth-forecast-to-7-for-2026-27/",
+ "page_date_shown": "2026-10-13",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "IMF raises India’s GDP growth forecast to 7% for 2026-27",
+ "tool_note": "First fetch refused (URL not on allowlist); fetched the cited URL after a WebSearch surfaced it. Fetch returned a stored copy.",
+ "collected": "2026-12-27"
+}

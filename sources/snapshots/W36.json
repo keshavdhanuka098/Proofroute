@@ -1,0 +1,13 @@
+{
+ "source_id": "W36",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "PIB Fact Check (via news outlet)",
+ "title": "Fact check: Is Finance Ministry giving Rs 46,715 to every citizen? Here's the truth behind the viral claim",
+ "url": "https://www.indiatvnews.com/news/india/fact-check-is-finance-ministry-giving-rs-46-715-to-every-citizen-here-s-the-truth-behind-the-viral-claim-2025-07-20-999742",
+ "page_date_shown": "none shown on page (URL contains 2025-07-20)",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "no such scheme has been announced by the Finance Ministry.",
+ "tool_note": "WebFetch tool answer; claim text is the news outlet's report of a viral message, not the original message. Same ministry, same scheme, same amount; claim says it was decided, PIB says it was not announced. Direct existence contradiction, not a date/scope/definition difference. Claim text is a fragment inside a debunking article, not the original message.",
+ "collected": "2026-12-27"
+}

@@ -1,0 +1,13 @@
+{
+ "source_id": "W33",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "CDC",
+ "title": "Mortality in the United States, 2025 (NCHS Data Brief No. 581)",
+ "url": "https://www.cdc.gov/nchs/products/databriefs/db581.htm",
+ "page_date_shown": "December 17, 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "In 2025, life expectancy at birth was 79.3 years for the total U.S. population",
+ "tool_note": "Tool said stored copy; retrieved_at 2026-12-27 11:56 UTC",
+ "collected": "2026-12-27"
+}

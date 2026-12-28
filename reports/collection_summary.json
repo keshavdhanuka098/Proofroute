@@ -1,0 +1,268 @@
+{
+ "version": "0.3",
+ "generated": "2026-12-28",
+ "total_records": 552,
+ "evidence_records": 276,
+ "contradiction_records": 276,
+ "v02_records_preserved": 500,
+ "new_records_v03": {
+  "evidence": 26,
+  "contradiction": 26
+ },
+ "by_data_class": {
+  "NATURAL_REAL_WORLD": {
+   "evidence": 68,
+   "contradiction": 68
+  },
+  "DERIVED_FROM_REAL_DATA": {
+   "evidence": 93,
+   "contradiction": 114
+  },
+  "SYNTHETICALLY_ALTERED": {
+   "evidence": 115,
+   "contradiction": 94
+  }
+ },
+ "natural_evidence_audit": {
+  "cases": 42,
+  "by_audit_result": {
+   "CLAIM_SOURCE_INACCESSIBLE": 1,
+   "CONTRADICTION_LABEL_QUESTIONED": 2,
+   "DIRECT_SUPPORT": 9,
+   "INDIRECT_OR_OVERSTATED": 6,
+   "NON_SUPPORT_CONFIRMED": 15,
+   "PARTIAL_LABEL_CONFIRMED": 8,
+   "SUPPORT_BY_ARITHMETIC": 1
+  },
+  "directly_verified": 9,
+  "label_change_proposed": [
+   "EV-107",
+   "EV-108",
+   "EV-177",
+   "EV-188",
+   "EV-208",
+   "EV-215",
+   "EV-219",
+   "EV-236"
+  ],
+  "with_source_flags": [
+   "EV-078",
+   "EV-107",
+   "EV-108"
+  ],
+  "passage_status": {
+   "NOT_VERIFIED": 3,
+   "VERIFIED": 39
+  },
+  "original_document_not_resolved": 35
+ },
+ "natural_contradiction_audit": {
+  "pairs": 42,
+  "by_audit_result": {
+   "COMPATIBLE_CONFIRMED": 3,
+   "CONTEXT_BASIS_WEAK": 5,
+   "CONTEXT_CONFIRMED": 11,
+   "GENUINE_CONFIRMED": 9,
+   "RECLASSIFIED": 10,
+   "SOURCE_PROBLEM": 4
+  },
+  "genuine_confirmed": 9,
+  "classification_changes_proposed": [
+   "CT-011",
+   "CT-013",
+   "CT-015",
+   "CT-225",
+   "CT-227",
+   "CT-242",
+   "CT-244",
+   "CT-249",
+   "CT-250"
+  ],
+  "assessment_only_changes_proposed": [
+   "CT-010"
+  ],
+  "proposed_assessment": {
+   "COMPATIBLE": 3,
+   "CONTEXT_DATE": 11,
+   "CONTEXT_DEFINITION": 4,
+   "CONTEXT_METHOD": 6,
+   "CONTEXT_SCOPE": 6,
+   "GENUINE": 9,
+   "NOT_COMPARABLE": 1,
+   "NOT_DETERMINABLE": 2
+  },
+  "confidence": {
+   "HIGH": 12,
+   "LOW": 9,
+   "MEDIUM": 21
+  },
+  "passage_status": {
+   "NOT_VERIFIED": 7,
+   "VERIFIED": 35
+  }
+ },
+ "new_natural_records_proposed_labels": {
+  "evidence": {
+   "PARTIALLY_SUPPORTED": 4,
+   "SUPPORTED": 9,
+   "UNSUPPORTED": 13
+  },
+  "contradiction": {
+   "AGREE / COMPATIBLE": 5,
+   "Contextual disagreement / CONTEXT_DATE": 15,
+   "Contextual disagreement / CONTEXT_DEFINITION": 1,
+   "Contextual disagreement / CONTEXT_METHOD": 2,
+   "Factual contradiction / GENUINE": 3
+  }
+ },
+ "genuine_by_construction_non_natural_pairs": 156,
+ "sources": {
+  "registry_entries": 84,
+  "cited_by_records": 84,
+  "web_excerpt_sources_cited": 71,
+  "verification_level_cited": {
+   "L0_NOT_VERIFIED": 6,
+   "L1_FETCH_TOOL_QUOTE": 65,
+   "L2_BYTE_VERIFIED": 13
+  },
+  "status_cited": {
+   "BYTE_VERIFIED_CORPUS_COPY": 5,
+   "BYTE_VERIFIED_PINNED_SNAPSHOT": 8,
+   "CONFIRMED_BY_FETCH_TOOL": 65,
+   "INACCESSIBLE": 4,
+   "NOT_FOUND": 1,
+   "TITLE_ONLY": 1
+  },
+  "inaccessible_or_unsupported_cited_web_sources": {
+   "W04": "NOT_FOUND",
+   "W09": "TITLE_ONLY",
+   "W20": "INACCESSIBLE",
+   "W02": "INACCESSIBLE",
+   "W24": "INACCESSIBLE",
+   "W13": "INACCESSIBLE"
+  },
+  "inaccessible_evidence_url_recheck": {
+   "ACCESSIBLE": 4,
+   "INACCESSIBLE": 6
+  },
+  "new_in_v03": 46,
+  "new_documents_in_v03": 35,
+  "distinct_documents_by_organization": {
+   "WHO": 19,
+   "RBI": 11,
+   "World Bank": 9,
+   "Our World in Data": 3,
+   "World Bank (data mirror)": 3,
+   "WMO": 3,
+   "HealthVer corpus": 3,
+   "MoSPI": 3,
+   "News outlet (reported viral claim)": 3,
+   "PIB Fact Check (via news outlet)": 3,
+   "Check-COVID corpus": 2,
+   "BLS": 2,
+   "CDC": 2,
+   "NOAA (data mirror)": 1,
+   "Global temperature series (data mirror)": 1,
+   "The Lancet": 1,
+   "United Nations": 1,
+   "CIDRAP": 1,
+   "The Weather Network": 1,
+   "Government of India (News On AIR)": 1,
+   "Deccan Herald": 1,
+   "Onmanorama": 1,
+   "Ministry of Finance (India)": 1
+  },
+  "cited_documents_by_organization": {
+   "WHO": 19,
+   "RBI": 11,
+   "World Bank": 9,
+   "World Bank (data mirror)": 3,
+   "Our World in Data": 3,
+   "WMO": 3,
+   "MoSPI": 3,
+   "HealthVer corpus": 3,
+   "News outlet (reported viral claim)": 3,
+   "PIB Fact Check (via news outlet)": 3,
+   "Check-COVID corpus": 2,
+   "CDC": 2,
+   "BLS": 2,
+   "NOAA (data mirror)": 1,
+   "The Weather Network": 1,
+   "The Lancet": 1,
+   "Global temperature series (data mirror)": 1,
+   "Ministry of Finance (India)": 1,
+   "United Nations": 1,
+   "CIDRAP": 1,
+   "Government of India (News On AIR)": 1,
+   "Deccan Herald": 1,
+   "Onmanorama": 1
+  },
+  "records_citing_organization": {
+   "Check-COVID corpus": 348,
+   "World Bank (data mirror)": 148,
+   "Our World in Data": 102,
+   "RBI": 44,
+   "WHO": 39,
+   "World Bank": 26,
+   "HealthVer corpus": 26,
+   "NOAA (data mirror)": 23,
+   "WMO": 6,
+   "MoSPI": 6,
+   "Global temperature series (data mirror)": 5,
+   "CDC": 4,
+   "BLS": 4,
+   "Ministry of Finance (India)": 3,
+   "Government of India (News On AIR)": 3,
+   "News outlet (reported viral claim)": 3,
+   "PIB Fact Check (via news outlet)": 3,
+   "The Weather Network": 2,
+   "The Lancet": 2,
+   "United Nations": 2,
+   "CIDRAP": 1,
+   "Deccan Herald": 1,
+   "Onmanorama": 1
+  }
+ },
+ "record_passage_status": {
+  "NOT_VERIFIED": 10,
+  "NO_PASSAGE": 10,
+  "VERIFIED": 532
+ },
+ "quality_flagged_records": [
+  "CT-254",
+  "CT-258",
+  "EV-255",
+  "EV-276"
+ ],
+ "pending_human_review": 552,
+ "human": {
+  "annotation_sheets_checked": 8,
+  "filled_human_cells_found": 0,
+  "human_verified_ground_truth": 0,
+  "note": "Sheets are blank. No human label has been collected; AI audit results are not human verification."
+ },
+ "incomplete_records": 10,
+ "proposed_label": {
+  "evidence": {
+   "CONTRADICTED": 32,
+   "PARTIALLY_SUPPORTED": 53,
+   "SUPPORTED": 90,
+   "UNSUPPORTED": 71,
+   "UNVERIFIABLE": 30
+  },
+  "contradiction": {
+   "AGREE": 40,
+   "Contextual disagreement": 62,
+   "Date and timeline contradiction": 19,
+   "Entity contradiction": 19,
+   "Factual contradiction": 68,
+   "Logical contradiction": 36,
+   "Numerical contradiction": 32
+  }
+ },
+ "validation": {
+  "errors": 0,
+  "unverified_snapshots": [],
+  "details": []
+ }
+}

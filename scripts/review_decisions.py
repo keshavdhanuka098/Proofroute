@@ -1,0 +1,87 @@
+# AI-proposed decisions (PENDING_HUMAN_REVIEW), made by reading each candidate. Not human verification.
+# Codes: N numerical, D date, E entity, F factual, L logical, X contextual, R rejected as not a contradiction.
+N,F,L="N","F","L"
+def x(b, why): return ("X", b, why)
+def g(c, why): return (c, None, why)
+def r(why): return ("R", why)
+CC_PAIRS = {
+0:g(L,"Says no drugs target the same proteins; the paper lists 69 that do."),1:g(N,"8-14 hours against 8-14 minutes."),
+2:g(L,"Says the segment is not in Neanderthals; the paper says it is inherited from them."),
+3:x("def","'Not likely to die' is absolute risk; the passage gives relative risk."),4:x("def","100% without symptoms against a 44% presymptomatic share, which excludes asymptomatic spread."),
+5:r("Claim is about other drug classes; passage addresses ACE inhibitors and ARBs only."),6:r("Claim is about catching flu; passage is about protection against SARS."),
+7:x("meth","'Other studies' did not find virus where this study did."),8:r("A fall in antibody levels does not contradict antibodies lasting."),
+9:g(F,"Infectious virus said absent from faeces; passage reports isolating it."),10:g(F,"'Not at all similar' against 'high sequence similarity'."),
+11:r("Claim is about Actemra; passage is about anakinra."),12:r("Claim is about mortality; passage is about viral clearance."),
+13:r("Passage advises protecting people with conditions; it says nothing on lower deadliness."),14:g(F,"Same Swedish finding stated as lower versus higher ICU risk."),
+15:x("scope","May concern a different saliva test."),16:r("Passage lists outcomes studied and gives no rates."),17:r("Claim text is missing the quantity being measured."),
+18:g(F,"Direction reversed: closed settings had 18.7 times higher odds."),19:r("Different decontamination method from the one in the claim."),
+20:g(F,"Decreased against increased mortality for hydroxychloroquine alone."),21:g(N,"One day against 3 to 5 days."),
+22:g(L,"Says indoor transmission was not documented; passage documents a church outbreak."),23:g(N,"Fourteen days against 1-3 days before symptoms."),
+24:g(L,"Says every positive resident had symptoms; 57% were asymptomatic."),25:g(F,"No reduction against 79% effectiveness."),
+26:g(F,"More against less susceptible."),27:g(N,"Five hospitalised and six deaths against three and two."),28:g(N,"100 attendees against 61."),
+29:g(N,"32 confirmed and 100% infected against 33 confirmed and 86.7%."),30:g(F,"Equal risk against 12 times higher deaths."),
+31:g(L,"No cases aged 20-39 against a rising share in that group."),32:g(F,"Hardly any presymptomatic spread against 44%."),
+33:g(F,"'Negligible' prolongation against 11% in a high-risk range."),34:g(L,"Can be against too fast to be contained by manual tracing."),
+35:g(N,"8.1-12.3% against 1.5-2.8% prevalence."),36:g(F,"Elderly said to have the lowest death rate; they account for most deaths."),
+37:g(L,"Cats cannot be infected against efficient replication in cats."),38:g(F,"No effect on a second wave against premature lifting bringing it earlier."),
+39:r("Claim is about COVID-19; passage is about SARS in 2003."),40:g(N,"20.49-40.16% against 2.49-4.16%."),
+41:g(L,"Very few unidentified infections against far more infections than confirmed."),42:g(F,"Majority diagnosed against over 80% undetected."),
+43:g(F,"Children a sizeable share against 1.7% of cases."),44:x("scope","May concern a different vaccine candidate."),
+45:g(L,"No relationship against an association with the virus."),46:x("def","'Show symptoms' against 'unrecognised' and asymptomatic infections."),
+47:g(F,"Antibodies said not to persist; titres stayed stable 2-3 months."),48:g(F,"No protection against reinfection versus none detectable on rechallenge."),
+49:g(N,"100% against 23% reduction."),50:g(F,"Almost no presymptomatic transmission against a majority from silent transmission."),
+51:g(F,"Equally likely against five or more times likelier."),52:x("def","'Relatively modest' against 'strong' responses, with no common baseline."),
+53:g(N,"1008 participants against 108."),54:g(L,"No immune response against an immunogenic vaccine."),
+55:g(F,"Very effective against not sufficient to prevent spread."),56:g(F,"No survival effect against a 71% mortality benefit."),
+57:g(F,"Harmful against efficient."),58:g(L,"Cannot evolve to escape against demonstrated antigenic evolution."),
+59:g(F,"Less against more likely to report restaurant dining."),60:g(L,"Would not become dominant by March against projected to."),
+61:x("meth","Different trials and outcomes (deaths versus disease progression)."),62:g(F,"No correlation against a positive association."),
+63:g(F,"Equally likely against 113% higher odds of hospitalisation."),64:x("meth","Claim cites 'a recent study'; passage is a single-institution cohort that may differ."),
+65:g(N,"At most 1 in 100 against a large majority."),66:r("Passage describes assay methods and says nothing on destroying the pathogen."),
+67:g(N,"100% against 5.9% health-care personnel."),68:g(F,"Fared better against worse outcomes."),
+69:g(F,"Most infections identified against ten times more infections than reported."),70:g(F,"Weak against robust T-cell and antibody responses."),
+71:g(L,"Many have high neutralising levels against most do not."),72:g(F,"Similar outcomes against lower mortality with early transfusion."),
+73:x("meth","'Other studies' report stability; this study reports decline."),74:g(F,"Flat against considerably increased anxiety and depression."),
+75:g(F,"Less aerosol when louder against transmission falling with lower voice."),76:g(L,"Outperformed placebo against no significant difference."),
+77:x("date","State of knowledge at the article's date against a later or different finding."),78:g(N,"50 feet against 2-4.8 metres."),
+79:x("meth","Weak association across early studies against a strong one in this analysis."),80:g(N,"95% against an estimated 76%."),
+81:g(F,"Less against more transmissible."),82:g(F,"Limits spread against linked to increased transmission."),
+83:g(F,"Equally against 2.4 times likelier to report restaurant dining."),84:g(F,"Same concern as men against women being more cautious."),
+}
+def h(c, why): return (c, None, why)
+HV_PAIRS = {
+6375:h(F,"More severe disease against decreased odds of Covid-19."),11765:x("scope","Severe disease against hospital admission."),
+2716:h(F,"May limit mortality against associated with increased mortality."),10496:h(F,"Does not last on surfaces against persists for days."),
+2868:x("meth","No significant difference against possible life-saving use."),4081:x("scope","Individual survival against a country-level correlation."),
+11729:x("date","No heightened risk against a hedged earlier concern."),9325:x("date","'Not declared a pandemic' was true before 11 March 2020."),
+11624:h(F,"Drugs make disease worse against no association with severity."),12154:h(F,"No raised risk against hypertension as a predictor."),
+7422:h(F,"Ibuprofen worsens outcomes against no association."),1797:h(F,"Distancing cannot help against observed slowing of spread."),
+11687:h(F,"Drugs make disease worse against harm not confirmed."),10047:x("date","No evidence of animal infection against later detections."),
+7528:x("date","Advice to avoid ibuprofen against no supporting evidence at another time."),3054:x("def","No medical benefit against reduced viral load."),
+9537:x("date","A good treatment against no effective therapy 'thus far'."),12200:h(F,"No raised risk against hypertension as most prevalent risk factor."),
+11654:x("meth","No added risk against a hedged association with mortality."),8552:h(F,"No effect of surgical masks against prevention of transmission."),
+2657:h(L,"Cannot spread without symptoms against confirmed asymptomatic transmission."),7213:h(F,"Higher mortality with ibuprofen against no worse outcomes."),
+8789:h(F,"Strong evidence of food spread against none identified."),6829:x("date","Dog-to-human transmission claimed against no indication at that time."),
+2697:h(L,"Not capable of spreading against possible asymptomatic transmission."),10773:h(L,"No risk from packages against possible surface infection."),
+}
+def P(w): return ("P", w)
+def U(w): return ("U", w)
+def C(w): return ("C", w)
+CLAIM_REVIEW = {
+2:P("40% figure is shown; a threefold rise in depression is not."),5:P("Singapore's higher detection capacity is shown; the 2.5 figure and Harvard attribution differ or are absent."),
+6:P("Silent transmission is shown; the 'about half' share is not."),7:U("Passage reports cell and ex vivo results, not protection in animals."),
+9:P("Viral load in oral samples is shown; the statement about this study's subjects is not."),10:P("Link to increased transmission is shown; the UK and Houston attribution is not."),
+13:P("Mask use with lockdown is shown as manageable; preventing future waves is not."),15:P("Women's greater caution is shown; concern about returning to workplaces is not."),
+17:P("Louder speech raising transmission is implied; the tenfold figure is not."),18:U("Passage concerns serostatus and severity, not a comparison with adult immune cells."),
+19:P("Higher risk for people with conditions is implied; the future regional toll is not."),20:P("Protection against SARS is shown; the flu finding is not."),
+34:U("Passage says airborne hospital transmission is plausible; air exchange rates are absent."),36:U("Passage is about anakinra, not Actemra."),
+40:P("Older ages dying more is shown; the rise from about 55 is not."),42:P("Neutralisation of SARS and MERS is shown; the new virus is not."),
+43:U("Passage gives ages 0-39 combined for March-April; it cannot establish nearly half in 20s-30s."),
+44:P("Early peak is shown, but at or before onset rather than in the days after it."),48:P("Immune response peaking at day 28 is shown; 'moderate' is not."),
+50:P("The 16-hour finding is shown; the three-hour figure is not."),54:U("Passage lists assay methods and says nothing about preserving the pathogen."),
+56:P("High similarity in one region is shown; the October report and data-mining account are not."),58:P("108 participants is shown; several laboratories is not."),
+59:U("Passage tests autoclaving, not vaporised hydrogen peroxide."),62:C("A large majority with neurological symptoms rules out 'up to a third'."),
+63:P("Positive monkey results are shown; 'second study in a week' is not."),67:C("Passage gives 33 confirmed, not 32."),
+68:("S","The passage states coronary heart disease can affect severity."),
+69:U("Passage concerns SARS, not COVID-19."),75:P("Higher mortality and worse function are shown; longer stays are not."),
+}

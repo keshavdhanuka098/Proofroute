@@ -1,0 +1,13 @@
+{
+ "source_id": "W67",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Global tuberculosis report 2025 - 1.1 TB incidence",
+ "url": "https://www.who.int/teams/global-programme-on-tuberculosis-and-lung-health/tb-reports/global-tuberculosis-report-2025/tb-disease-burden/1-1-tb-incidence",
+ "page_date_shown": "none shown (content covers 2024 estimates)",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "An estimated global total of 10.7 million people (95% uncertainty interval [UI]: 9.9–11.5 million) fell ill with TB in 2024",
+ "tool_note": "stored copy; retrieved_at 2026-12-27 12:13 UTC",
+ "collected": "2026-12-27"
+}

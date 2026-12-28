@@ -1,0 +1,13 @@
+{
+ "source_id": "W68",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Tuberculosis",
+ "url": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis",
+ "page_date_shown": "12 November 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "In 2025, an estimated 10.6 million people fell ill with TB worldwide",
+ "tool_note": "stored copy; retrieved_at 2026-12-27 03:40 UTC",
+ "collected": "2026-12-27"
+}

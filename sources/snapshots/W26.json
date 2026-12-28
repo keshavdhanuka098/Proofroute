@@ -1,0 +1,13 @@
+{
+ "source_id": "W26",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "Onmanorama",
+ "title": "IMF India growth forecast",
+ "url": "https://www.onmanorama.com/news/business/2026/01/19/imf-india-growth-forecast.html",
+ "page_date_shown": "2026-01-19",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "growth forecast to 6.4 per cent for the fiscal year 2026-27",
+ "tool_note": "First fetch refused (URL not on allowlist); fetched the cited URL after a WebSearch surfaced it. Partial sentence quoted. Page headline is about the FY26 7.3% forecast.",
+ "collected": "2026-12-27"
+}

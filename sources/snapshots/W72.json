@@ -1,0 +1,13 @@
+{
+ "source_id": "W72",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Despite notable progress, road safety remains urgent global issue",
+ "url": "https://www.who.int/news/item/13-12-2023-despite-notable-progress-road-safety-remains-urgent-global-issue",
+ "page_date_shown": "13 December 2023",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "The annual number of road traffic deaths fell slightly to 1.19 million per year, according to the latest WHO report.",
+ "tool_note": "stored copy; retrieved_at 2026-12-26 14:52 UTC",
+ "collected": "2026-12-27"
+}

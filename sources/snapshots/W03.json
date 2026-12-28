@@ -1,0 +1,13 @@
+{
+ "source_id": "W03",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Tuberculosis fact sheet",
+ "url": "https://www.who.int/mediacentre/factsheets/fs104/en/",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "A total of 1.23 million people died from tuberculosis (TB) in 2024",
+ "tool_note": "Stored copy, retrieved_at unknown.",
+ "collected": "2026-12-27"
+}

@@ -1,0 +1,13 @@
+{
+ "source_id": "W70",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Tobacco use declines despite tobacco industry efforts to jeopardize progress",
+ "url": "https://www.who.int/news/item/16-01-2024-tobacco-use-declines-despite-tobacco-industry-efforts-to-jeopardize-progress",
+ "page_date_shown": "16 January 2024",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Globally there are 1.25 billion adult tobacco users",
+ "tool_note": "stored copy; retrieved_at 2026-12-18 11:54 UTC",
+ "collected": "2026-12-27"
+}

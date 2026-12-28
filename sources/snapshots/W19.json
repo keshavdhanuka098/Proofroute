@@ -1,0 +1,13 @@
+{
+ "source_id": "W19",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WMO",
+ "title": "WMO confirms 2025 was one of warmest years on record (release text)",
+ "url": "https://wmo.int/node/38190",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Two of these datasets ranked 2025 as the second warmest year",
+ "tool_note": "First fetch refused (URL not on allowlist); fetched the cited URL after a WebSearch surfaced it. Only first clause quoted. Metadata says 2026-01-13.",
+ "collected": "2026-12-27"
+}

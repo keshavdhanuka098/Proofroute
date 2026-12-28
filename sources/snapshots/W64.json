@@ -1,0 +1,13 @@
+{
+ "source_id": "W64",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "World Bank",
+ "title": "Global Economic Prospects (landing page)",
+ "url": "https://www.worldbank.org/gep",
+ "page_date_shown": "June 2026 edition (press release dated June 11, 2026)",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "global growth is projected to slow to 2.5 percent in 2026",
+ "tool_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-12-22 23:50 UTC (stored copy)",
+ "collected": "2026-12-27"
+}

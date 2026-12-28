@@ -1,0 +1,13 @@
+{
+ "source_id": "W31",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "BLS",
+ "title": "The Employment Situation — November 2026",
+ "url": "https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf",
+ "page_date_shown": "December 4, 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "the unemployment rate changed little at 4.0 percent",
+ "tool_note": "Tool said stored copy; retrieved_at 2026-12-27 12:13 UTC (host dol.gov, BLS release)",
+ "collected": "2026-12-27"
+}

@@ -1,0 +1,121 @@
+{
+ "records": [
+  {
+   "org": "World Bank",
+   "source_key": "wb_india_press_apr2026",
+   "title": "India remains among the fastest-growing economies (press release)",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/04/09/india-remains-among-the-fastest-growing-economies",
+   "page_date": "April 9, 2026",
+   "excerpt": "Growth in India is projected at 6.6% in FY27.",
+   "metric": "India real GDP growth forecast FY2026/27",
+   "value": "6.6%",
+   "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-12-12 02:21 UTC (stored copy)"
+  },
+  {
+   "org": "World Bank",
+   "source_key": "wb_idu_apr2026_execsum",
+   "title": "April 2026 India Development Update Executive Summary",
+   "url": "https://thedocs.worldbank.org/en/doc/bc420dc95d716bc0ab8d956efd0b873c-0310012026/original/April-2026-India-Development-Update-Executive-Summary.pdf",
+   "page_date": "April 2026",
+   "excerpt": "In FY27, growth is projected at 6.6 percent, reflecting headwinds from the Middle East conflict.",
+   "metric": "India GDP growth forecast FY2026/27",
+   "value": "6.6%",
+   "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-10-26 16:53 UTC (stored copy)"
+  },
+  {
+   "org": "World Bank",
+   "source_key": "wb_idu_oct2026",
+   "title": "India Development Update - October 2026",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/10/06/india-development-update-oct-2026",
+   "page_date": "October 6, 2026",
+   "excerpt": "India's economy is projected to grow at 7.1% in FY27 supported by robust domestic demand and strong exports",
+   "metric": "India GDP growth forecast FY2026/27",
+   "value": "7.1%",
+   "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-12-26 06:35 UTC (stored copy)"
+  },
+  {
+   "org": "World Bank",
+   "source_key": "wb_gep_jan2026_pr",
+   "title": "Global Economy Shows Resilience Amid Historic Trade, Policy Uncertainty (GEP January 2026 press release)",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/01/13/global-economic-prospects-january-2026-press-release",
+   "page_date": "January 13, 2026",
+   "excerpt": "Global growth is projected to remain broadly steady over the next two years, easing to 2.6% in 2026",
+   "metric": "Global GDP growth forecast 2026",
+   "value": "2.6%",
+   "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-12-26 05:18 UTC (stored copy)"
+  },
+  {
+   "org": "World Bank",
+   "source_key": "wb_gep_jan2026_ch1",
+   "title": "Global Economic Prospects, January 2026 - Chapter 1 Highlights",
+   "url": "https://thedocs.worldbank.org/en/doc/7ce50b5aa95bef66048680bba9926ec8-0050012026/related/GEP-Jan-2026-Chapter-1-Highlights.pdf",
+   "page_date": "not stated on page",
+   "excerpt": "global growth is projected to edge down to 2.6 percent this year as several supportive factors fade",
+   "metric": "Global GDP growth forecast 2026",
+   "value": "2.6%",
+   "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at not given in tool output (stored copy)"
+  },
+  {
+   "org": "World Bank",
+   "source_key": "wb_gep_jun2026_pr",
+   "title": "Middle East Conflict Sends Global Growth to Lowest Rate Since COVID-19 (GEP June 2026 press release)",
+   "url": "https://www.worldbank.org/en/news/press-release/2026/06/11/global-economic-prospects-june-2026-press-release",
+   "page_date": "June 11, 2026",
+   "excerpt": "Global growth is forecast to slow to 2.5% in 2026, down from 2.9% in 2025.",
+   "metric": "Global GDP growth forecast 2026",
+   "value": "2.5%",
+   "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-12-21 03:32 UTC (stored copy)"
+  },
+  {
+   "org": "World Bank",
+   "source_key": "wb_gep_jun2026_ch1",
+   "title": "Global Economic Prospects, June 2026 - Chapter 1 Highlights",
+   "url": "https://thedocs.worldbank.org/en/doc/2b672b3b0415d6b66c45b66579db4ef5-0050012026/related/GEP-Jun-2026-Chapter-1-Highlights.pdf",
+   "page_date": "not stated on page",
+   "excerpt": "Global growth is expected to slow to 2.5 percent in 2026, weaker than previous forecasts,",
+   "metric": "Global GDP growth forecast 2026",
+   "value": "2.5%",
+   "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-10-26 21:12 UTC (stored copy)"
+  },
+  {
+   "org": "World Bank",
+   "source_key": "wb_gep_landing",
+   "title": "Global Economic Prospects (landing page)",
+   "url": "https://www.worldbank.org/gep",
+   "page_date": "June 2026 edition (press release dated June 11, 2026)",
+   "excerpt": "global growth is projected to slow to 2.5 percent in 2026",
+   "metric": "Global GDP growth forecast 2026",
+   "value": "2.5%",
+   "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-12-22 23:50 UTC (stored copy)"
+  },
+  {
+   "org": "World Bank",
+   "source_key": "wb_poverty_update_fall2025",
+   "title": "Poverty & Inequality Update, Fall 2025",
+   "url": "https://thedocs.worldbank.org/en/doc/229ff18129687a785f08af7cfb28e5e1-0350012025/original/WBG-Poverty-and-Inequality-Update-Fall-2025.pdf",
+   "page_date": "October 2025",
+   "excerpt": "declined from around 2.3 billion to around 831 million.",
+   "metric": "People in extreme poverty worldwide, 2025 (fragment of sentence: 'From 1990 to 2025, the total number of people worldwide living in extreme poverty')",
+   "value": "~831 million",
+   "fetch_note": "WebFetch answer was produced by a small model, not raw page text; tool note: retrieved_at 2026-10-25 17:04 UTC (stored copy)"
+  }
+ ],
+ "failed": [
+  {
+   "url": "https://www.worldbank.org/en/news/press-release/2026/04/08/south-asia-economic-update-april-2026",
+   "reason": "Fetched OK but no India-specific figure in tool output"
+  },
+  {
+   "url": "https://www.worldbank.org/en/news/press-release/2026/01/13/global-economic-prospects-january-2026-press-release and .../06/11/...june-2026-press-release",
+   "reason": "No India-specific forecast (only South Asia) - not used for India"
+  },
+  {
+   "url": "GEP Jan/Jun 2026 Chapter 1 Highlights PDFs (India figure)",
+   "reason": "India FY26/27 value only inferred from table row by tool; no sentence, not recorded"
+  },
+  {
+   "url": "https://www.worldbank.org/en/news/press-release/2026/04/09/india-remains-among-the-fastest-growing-economies (first attempt)",
+   "reason": "Tool error: quoted passage too long; refetched successfully"
+  }
+ ]
+}

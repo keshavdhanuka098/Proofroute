@@ -1,0 +1,13 @@
+{
+ "source_id": "W12",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "14.9 million excess deaths associated with the COVID-19 pandemic",
+ "url": "https://www.who.int/news/item/05-05-2022-14.9-million-excess-deaths-were-associated-with-the-COVID-19-pandemic-in-2020-and-2021",
+ "page_date_shown": "2022-05-05",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "14.9 million excess deaths associated with the COVID-19 pandemic in 2020 and 2021",
+ "tool_note": "Stored copy, retrieved_at 2026-12-27 04:08 UTC. Matched in the headline.",
+ "collected": "2026-12-27"
+}

@@ -1,0 +1,13 @@
+{
+ "source_id": "W09",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "46% of adults with hypertension are unaware (WHO Global report on hypertension 2025)",
+ "url": "https://www.hifa.org/node/96856099",
+ "page_date_shown": "2025-09-28",
+ "status": "TITLE_ONLY",
+ "tool_quote": "46% of adults with hypertension are unaware that they have the condition (2) WHO Global report on hypertension 2025",
+ "tool_note": "Excerpt wording found only in the page title/headline; fetch says the body contains no 46% figure.",
+ "collected": "2026-12-27"
+}

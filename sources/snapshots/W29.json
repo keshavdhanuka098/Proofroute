@@ -1,0 +1,13 @@
+{
+ "source_id": "W29",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "MoSPI",
+ "title": "Press Release of Consumer Price Index on Base 2024=100 for October, 2026",
+ "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1794480048335-Press%20Release%20of%20CPI%20for%20October%202026%20.pdf",
+ "page_date_shown": "12 November 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Retail inflation based on Consumer Price Index in October, 2026 is 6.09%",
+ "tool_note": "WebFetch gave no retrieved_at and no stored-copy label",
+ "collected": "2026-12-27"
+}

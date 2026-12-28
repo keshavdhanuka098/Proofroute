@@ -1,0 +1,13 @@
+{
+ "source_id": "W07",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Tuberculosis (TB)",
+ "url": "https://afro.who.int/health-topics/tuberculosis",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "From 2015 to 2024, global TB incidence fell by only 12%",
+ "tool_note": "Stored copy, retrieved_at 2026-11-29 14:52 UTC. No publication date; last modified 27/08/2026.",
+ "collected": "2026-12-27"
+}

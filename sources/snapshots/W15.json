@@ -1,0 +1,13 @@
+{
+ "source_id": "W15",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "CIDRAP",
+ "title": "Global COVID-19 deaths may be 3 times higher than recorded",
+ "url": "https://www.cidrap.umn.edu/global-covid-19-deaths-may-be-3-times-higher-recorded",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "an estimated 5.9 million COVID-19 deaths were recorded globally in 2020 and 2021",
+ "tool_note": "First fetch refused (URL not on allowlist); fetched the cited URL after a WebSearch surfaced it. Fetch returned a stored copy. No date shown on page.",
+ "collected": "2026-12-27"
+}

@@ -1,0 +1,13 @@
+{
+ "source_id": "W66",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "New tools saved a million lives from malaria last year but progress under threat as drug resistance rises",
+ "url": "https://www.who.int/news/item/04-12-2025-new-tools-saved-a-million-lives-from-malaria-last-year-but-progress-under-threat-as-drug-resistance-rises",
+ "page_date_shown": "4 December 2025",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "there were an estimated 282 million malaria cases and 610 000 deaths in 2024",
+ "tool_note": "stored copy; retrieved_at 2026-12-27 09:08 UTC",
+ "collected": "2026-12-27"
+}

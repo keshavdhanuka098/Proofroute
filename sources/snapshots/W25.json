@@ -1,0 +1,13 @@
+{
+ "source_id": "W25",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "Deccan Herald",
+ "title": "IMF raises India FY27 GDP growth projection to 6.5%",
+ "url": "https://www.deccanherald.com/business/economy/imf-raises-india-fy27-gdp-growth-projection-to-65-3967810",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "projects a growth of 6.5% for 2026-27 and CPI inflation of 4.7%",
+ "tool_note": "First fetch refused (URL not on allowlist); fetched the cited URL after a WebSearch surfaced it.",
+ "collected": "2026-12-27"
+}

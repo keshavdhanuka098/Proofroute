@@ -1,0 +1,13 @@
+{
+ "source_id": "W06",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Tuberculosis (TB) factsheet, Key Facts (Updated 2026)",
+ "url": "https://www.afro.who.int/pt/node/605",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "TB incidence fell by about 28% and TB deaths by about 46%",
+ "tool_note": "Stored copy, retrieved_at 2026-12-19 07:06 UTC. No publication date; last modified 27/08/2026. Figures are for the African Region.",
+ "collected": "2026-12-27"
+}

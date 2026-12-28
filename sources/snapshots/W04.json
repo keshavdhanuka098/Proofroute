@@ -1,0 +1,13 @@
+{
+ "source_id": "W04",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Tuberculose (TB)",
+ "url": "https://www.afro.who.int/health-topics/tuberculosis-tb",
+ "page_date_shown": null,
+ "status": "NOT_FOUND",
+ "tool_quote": "continues to be the leading cause of death from a single infectious agent, above HIV/AIDS.",
+ "tool_note": "Stored copy, retrieved_at 2026-11-29 14:52 UTC. No publication date; last modified 27/08/2026. Fetch reports the page does not say TB is second after COVID-19; it says TB is the leading single-agent killer.",
+ "collected": "2026-12-27"
+}

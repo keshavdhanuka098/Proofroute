@@ -1,0 +1,13 @@
+{
+ "source_id": "W05",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Global tuberculosis report 2024",
+ "url": "https://www.who.int/teams/global-tuberculosis-programme/tb-reports/global-tuberculosis-report-2024",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "In 2023, TB returned to being the world’s leading infectious disease killer",
+ "tool_note": "Stored copy, retrieved_at 2026-12-23 03:51 UTC. Fetch says the excerpt on the page is cut off and the report is marked superseded.",
+ "collected": "2026-12-27"
+}

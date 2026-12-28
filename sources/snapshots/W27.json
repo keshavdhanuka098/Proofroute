@@ -1,0 +1,13 @@
+{
+ "source_id": "W27",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "MoSPI",
+ "title": "Press Note on Quarterly Estimates of Gross Domestic Product for the First Quarter (April-June) of 2026-27",
+ "url": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1788174301107-Press%20Note%20on%20GDP%20Estimates%20for%20Q1%202026-27.pdf",
+ "page_date_shown": "31 August 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Real GDP has been estimated to grow by 7.8% in Q1 of FY 2026-27",
+ "tool_note": "WebFetch gave no retrieved_at and no stored-copy label",
+ "collected": "2026-12-27"
+}

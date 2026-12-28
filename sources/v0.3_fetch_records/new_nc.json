@@ -1,0 +1,82 @@
+{
+ "records": [
+  {
+   "org": "Viral claim (reported)",
+   "source_key": "nc0a",
+   "title": "Fact check: Is Finance Ministry giving Rs 46,715 to every citizen? Here's the truth behind the viral claim",
+   "url": "https://www.indiatvnews.com/news/india/fact-check-is-finance-ministry-giving-rs-46-715-to-every-citizen-here-s-the-truth-behind-the-viral-claim-2025-07-20-999742",
+   "page_date": "none shown on page (URL contains 2025-07-20)",
+   "excerpt": "the Finance Ministry has decided to provide Rs 46,715 to each individual to ease the burden.",
+   "metric": "claim vs official denial",
+   "value": "a",
+   "domain": "governance",
+   "publisher": "News outlet quoting viral message",
+   "fetch_note": "WebFetch tool answer; claim text is the news outlet's report of a viral message, not the original message. Same ministry, same scheme, same amount; claim says it was decided, PIB says it was not announced. Direct existence contradiction, not a date/scope/definition difference. Claim text is a fragment inside a debunking article, not the original message."
+  },
+  {
+   "org": "PIB Fact Check (reported)",
+   "source_key": "nc0b",
+   "title": "Fact check: Is Finance Ministry giving Rs 46,715 to every citizen? Here's the truth behind the viral claim",
+   "url": "https://www.indiatvnews.com/news/india/fact-check-is-finance-ministry-giving-rs-46-715-to-every-citizen-here-s-the-truth-behind-the-viral-claim-2025-07-20-999742",
+   "page_date": "none shown on page (URL contains 2025-07-20)",
+   "excerpt": "no such scheme has been announced by the Finance Ministry.",
+   "metric": "claim vs official denial",
+   "value": "b",
+   "domain": "governance",
+   "publisher": "News outlet quoting PIB Fact Check",
+   "fetch_note": "WebFetch tool answer; claim text is the news outlet's report of a viral message, not the original message. Same ministry, same scheme, same amount; claim says it was decided, PIB says it was not announced. Direct existence contradiction, not a date/scope/definition difference. Claim text is a fragment inside a debunking article, not the original message."
+  },
+  {
+   "org": "Viral claim (reported)",
+   "source_key": "nc1a",
+   "title": "Fack Check: Centre giving free mobile recharge to school-going children? Key details here",
+   "url": "https://www.thestatesman.com/india/fack-check-centre-giving-free-mobile-recharge-to-school-going-children-key-details-here-1503587974.html",
+   "page_date": "Thursday, April 30 (year not shown)",
+   "excerpt": "the government will provide free mobile recharge for three months to all school-going children.",
+   "metric": "claim vs official denial",
+   "value": "a",
+   "domain": "governance",
+   "publisher": "News outlet quoting viral message",
+   "fetch_note": "WebFetch tool answer; claim text is the news outlet's report of a viral message, not the original message. Claim asserts a government announcement of free recharge; PIB denies any such announcement by PM or central government. Same subject and actor, no scope difference. Year not shown on page."
+  },
+  {
+   "org": "PIB Fact Check (reported)",
+   "source_key": "nc1b",
+   "title": "Fack Check: Centre giving free mobile recharge to school-going children? Key details here",
+   "url": "https://www.thestatesman.com/india/fack-check-centre-giving-free-mobile-recharge-to-school-going-children-key-details-here-1503587974.html",
+   "page_date": "Thursday, April 30 (year not shown)",
+   "excerpt": "No such announcement has been made by Prime Minister @narendramodi or the central government.",
+   "metric": "claim vs official denial",
+   "value": "b",
+   "domain": "governance",
+   "publisher": "News outlet quoting PIB Fact Check",
+   "fetch_note": "WebFetch tool answer; claim text is the news outlet's report of a viral message, not the original message. Claim asserts a government announcement of free recharge; PIB denies any such announcement by PM or central government. Same subject and actor, no scope difference. Year not shown on page."
+  },
+  {
+   "org": "Viral claim (reported)",
+   "source_key": "nc3a",
+   "title": "Govt Is Reading Your WhatsApp Messages? The Truth Behind the Viral Triple Tick Claim: PIB Fact Check",
+   "url": "https://www.goodreturns.in/news/govt-is-reading-your-whatsapp-messages-the-truth-behind-the-viral-triple-tick-claim-pib-fact-check-1447075.html",
+   "page_date": "Sunday, August 3, 2025, 12:35 IST",
+   "excerpt": "says that the Indian government has issued new WhatsApp monitoring guidelines.",
+   "metric": "claim vs official denial",
+   "value": "a",
+   "domain": "governance",
+   "publisher": "News outlet quoting viral message",
+   "fetch_note": "WebFetch tool answer; claim text is the news outlet's report of a viral message, not the original message. Government issued guidelines vs government released no such guidelines. Direct polarity contradiction on the same act. Claim text was truncated by the fetch tool."
+  },
+  {
+   "org": "PIB Fact Check (reported)",
+   "source_key": "nc3b",
+   "title": "Govt Is Reading Your WhatsApp Messages? The Truth Behind the Viral Triple Tick Claim: PIB Fact Check",
+   "url": "https://www.goodreturns.in/news/govt-is-reading-your-whatsapp-messages-the-truth-behind-the-viral-triple-tick-claim-pib-fact-check-1447075.html",
+   "page_date": "Sunday, August 3, 2025, 12:35 IST",
+   "excerpt": "That information is FALSE! The Government of India has NOT released any such guidelines.",
+   "metric": "claim vs official denial",
+   "value": "b",
+   "domain": "governance",
+   "publisher": "News outlet quoting PIB Fact Check post on X",
+   "fetch_note": "WebFetch tool answer; claim text is the news outlet's report of a viral message, not the original message. Government issued guidelines vs government released no such guidelines. Direct polarity contradiction on the same act. Claim text was truncated by the fetch tool."
+  }
+ ]
+}

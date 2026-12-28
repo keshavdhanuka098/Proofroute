@@ -1,0 +1,13 @@
+{
+ "source_id": "W21",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "RBI",
+ "title": "RBI MPC December 2026 note",
+ "url": "https://infomericstorage.blob.core.windows.net/uploads/rbi_mpc_dec26_ac60d485eb.pdf",
+ "page_date_shown": null,
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "GDP growth forecast raised to 7.5% for FY2026-27, from 7.1% in October.",
+ "tool_note": "First fetch refused (URL not on allowlist); fetched the cited URL after a WebSearch surfaced it. Fetch returned a stored copy. Line is under Key Takeaways (confirmed on a second fetch that included the excerpt in the prompt); body text words it 'The RBI has raised its FY2026-27 GDP growth forecast to 7.5% from 7.1% in October.' Page header says December 2026, no exact date.",
+ "collected": "2026-12-27"
+}

@@ -1,0 +1,13 @@
+{
+ "source_id": "W71",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Road traffic injuries",
+ "url": "https://www.who.int/news-room/fact-sheets/detail/road-traffic-Injuries",
+ "page_date_shown": "20 July 2026",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "Approximately 1.16 million people die each year as a result of road traffic crashes.",
+ "tool_note": "stored copy; retrieved_at 2026-12-26 13:25 UTC",
+ "collected": "2026-12-27"
+}

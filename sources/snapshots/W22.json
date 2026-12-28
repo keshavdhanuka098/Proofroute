@@ -1,0 +1,13 @@
+{
+ "source_id": "W22",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "RBI",
+ "title": "RBI keeps policy repo rate unchanged at 5.25 percent",
+ "url": "https://www.newsonair.gov.in/rbi-to-announce-its-bi-monthly-monetary-policy-review-today",
+ "page_date_shown": "2026-02-06",
+ "status": "CONFIRMED_BY_FETCH_TOOL",
+ "tool_quote": "RBI keeps policy repo rate unchanged at 5.25 percent",
+ "tool_note": "First fetch refused (URL not on allowlist); fetched the cited URL after a WebSearch surfaced it. Excerpt matches the headline.",
+ "collected": "2026-12-27"
+}

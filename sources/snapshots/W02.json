@@ -1,0 +1,13 @@
+{
+ "source_id": "W02",
+ "snapshot_type": "FETCH_TOOL_EXTRACT",
+ "warning": "Not raw page bytes. The fetch tool returns a model-written answer about the page; the quote below is what it returned.",
+ "organization": "WHO",
+ "title": "Facts on tuberculosis",
+ "url": "https://www.emro.who.int/tuberculosis/infocus/facts-on-tuberculosis.html",
+ "page_date_shown": null,
+ "status": "INACCESSIBLE",
+ "tool_quote": null,
+ "tool_note": "WebFetch SERVER_ERROR; immediate retry was declined by the tool as too soon.",
+ "collected": "2026-12-27"
+}
