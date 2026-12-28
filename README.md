@@ -1,69 +1,271 @@
-# ProofRoute 
+# ProofRoute
+### Evidence-Aware AI for Claim Verification, Source Analysis & Research Reliability
 
-Evidence-support and contradiction cases for evaluating ProofRoute. This directory holds data and scripts only; the ProofRoute application is untouched.
+<p align="center">
+  **Verify claims. Trace evidence. Understand uncertainty.**
+</p>
 
-**Read this first:** there are **no human-verified labels**. All 552 records are `PENDING_HUMAN_REVIEW`. Source verification (a passage exists and appears to say what is claimed) is not human ground truth. No accuracy or benchmark figure is reported here.
+ProofRoute is an evidence-aware AI research platform designed to analyze claims, retrieve supporting information, identify contradictions, and present transparent evidence trails.
 
-## Contents (v0.3)
+Instead of producing answers without context, ProofRoute focuses on **where information comes from, how strongly the evidence supports a claim, and where uncertainty remains.**
 
-| | Evidence | Contradiction |
-|---|---|---|
-| NATURAL_REAL_WORLD | 68 | 68 |
-| DERIVED_FROM_REAL_DATA | 93 | 114 |
-| SYNTHETICALLY_ALTERED | 115 | 94 |
-| Total | 276 | 276 |
+---
 
-- `datasets/evidence_cases.jsonl`, `datasets/contradiction_cases.jsonl`: current data (v0.1 and v0.2 copies in `datasets/v0.1/`, `datasets/v0.2/`; per-class files in `datasets/by_data_class/`).
-- `sources/source_registry.json`: 78 sources (URL, title, retrieval date, passage, SHA-256 where applicable, `organization`, `verification_v03`).
-- `sources/snapshots/W*.json`: one per web source. These are **fetch-tool extracts, not raw page copies.**
-- `annotations/v0.2/`, `annotations/v0.3/`: blank sheets for two independent reviewers, plus a coordinator-only key and `ANNOTATION_GUIDE.md`.
-- `reports/collection_report.md` and `collection_summary.json`: actual counts. `reports/v0.2/`: the earlier report.
+## Overview
 
-## Data classes
+Information available online is often fragmented, contradictory, outdated, or insufficiently supported. Traditional AI systems can generate convincing responses without making the reliability of their underlying evidence clear.
 
-- **NATURAL_REAL_WORLD**: text that exists in a real source as published (or a real claim paired with a real source passage). The pairing and the label are still ours.
-- **DERIVED_FROM_REAL_DATA**: built from real data but with annotator-written or computed parts (for example Check-COVID REFUTE claims are annotator negations; pairs computed from real numbers).
-- **SYNTHETICALLY_ALTERED**: real text deliberately edited. Never present these as natural.
+ProofRoute addresses this problem through an evidence-oriented verification workflow that combines claim analysis, research retrieval, evidence assessment, and structured reporting.
 
-## Verification levels
+The platform aims to make AI-assisted research more transparent, traceable, and accountable.
 
-- **L2**: re-derived from a pinned SHA-256 snapshot or corpus copy (13 cited sources).
-- **L1**: a fetch tool returned the quote (59 cited sources). Weaker than byte-level.
-- **L0**: inaccessible, not found, or title only (6 cited sources: W02, W04, W09, W13, W20, W24).
+## Key Capabilities
 
-## What v0.3 changed
+| Capability | Description |
+|---|---|
+| Claim Analysis | Breaks submitted information into claims that can be investigated. |
+| Evidence Retrieval | Collects relevant information from available research sources. |
+| Source Traceability | Maintains references and source information for retrieved evidence. |
+| Contradiction Analysis | Examines conflicting evidence and competing claims. |
+| Evidence Assessment | Evaluates how retrieved evidence relates to the original claim. |
+| Uncertainty Awareness | Avoids treating incomplete evidence as definitive verification. |
+| Evaluation Framework | Provides datasets, annotation workflows, and validation scripts for systematic testing. |
 
-1. Audited the 42 natural evidence and 42 natural contradiction records. Results are in each record's `audit_v03` block, as proposals. `expected_label` and `expected_classification` were not changed.
-2. Added 26 evidence and 26 contradiction records (IDs continue after v0.2) from RBI, World Bank, WHO, MoSPI, Ministry of Finance, BLS and CDC pages. The 23 official-source pairs contain no genuine contradiction (date, definition or method differences, or compatible). 3 pairs are a viral claim versus a PIB Fact Check denial, as reported by news outlets (proposed GENUINE, MEDIUM confidence).
-3. Added the `organization` field and snapshot files for web sources.
-4. Flagged 4 new records (EV-255, EV-276, CT-254, CT-258) whose text is a subject-less quote fragment (`quality_flags`).
-5. Extended the validator (it also checks that all 500 v0.2 records are unchanged) and new blank annotation sheets in `annotations/v0.3/`.
+## How It Works
 
-Headline audit numbers (details in the report): 9 evidence cases directly verified, 9 audited contradiction pairs confirmed genuine (plus 3 newly proposed), 6 cited sources unverified, 9 contradiction labels proposed for reclassification.
+ProofRoute follows a structured research and verification pipeline.
 
-## Reproduce
+1. **Claim Input** – The user submits a statement or research question.
+2. **Claim Processing** – The system identifies the claim and prepares it for investigation.
+3. **Evidence Collection** – Relevant sources and supporting information are retrieved.
+4. **Evidence Analysis** – Retrieved information is examined for relevance, support, and contradiction.
+5. **Verification Assessment** – The system produces an evidence-based assessment.
+6. **Transparent Reporting** – Results are presented with supporting references and uncertainty information.
 
-Run from this directory with `python -I`:
+## System Architecture
 
+```text
+             USER INPUT
+                 |
+                 v
+          CLAIM PROCESSING
+                 |
+                 v
+          RESEARCH PIPELINE
+                 |
+                 v
+          EVIDENCE COLLECTION
+                 |
+                 v
+          EVIDENCE ANALYSIS
+                 |
+          +------+------+
+          |             |
+          v             v
+      SUPPORTING    CONTRADICTING
+       EVIDENCE       EVIDENCE
+          |             |
+          +------+------+
+                 |
+                 v
+        VERIFICATION ENGINE
+                 |
+                 v
+       UNCERTAINTY ASSESSMENT
+                 |
+                 v
+         STRUCTURED REPORT
 ```
-scripts/collect_sources.py / build_dataset.py   # v0.1 pipeline (guarded against erasing v0.2)
-scripts/upgrade_v02.py                          # v0.1 -> v0.2
-scripts/upgrade_v03.py                          # v0.2 -> v0.3 (reads datasets/v0.2, sources/source_registry_v0.2.json)
-scripts/export_annotations.py --version 0.3     # refuses to overwrite sheets that contain human input
-scripts/validate_dataset.py --self-test         # exit 0 = no errors
-scripts/make_report.py                          # regenerate reports/collection_report.md
-scripts/snapshot_web.py --capture --verify      # run where the sites are reachable
+
+## Evaluation Framework
+
+A major component of ProofRoute is its dedicated evaluation infrastructure.
+
+The evaluation module is designed to support systematic testing of evidence analysis and contradiction handling.
+
+### Evaluation Components
+
+- **Evidence Dataset:** Structured cases for evaluating evidence-related behaviour.
+- **Contradiction Dataset:** Cases designed to examine conflicting information.
+- **Annotation Workflow:** Human-readable annotation guidelines and pending label files.
+- **Source Registry:** Records source information and dataset provenance.
+- **Collection Scripts:** Tools for collecting and preparing evaluation material.
+- **Validation Scripts:** Checks dataset structure and consistency.
+- **Evaluation Reports:** Machine-readable summaries of collection and validation activities.
+
+The evaluation infrastructure is intended to support reproducibility and facilitate future improvements.
+
+## Technology Stack
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+### Backend
+- Python
+- FastAPI
+- REST API architecture
+
+### Research & Evaluation
+- Python-based research pipeline
+- Structured JSON and JSONL datasets
+- Evidence and contradiction annotation workflows
+- Automated dataset validation
+
+## Project Structure
+
+```text
+ProofRoute/
+│
+├── backend/
+│   ├── app.py
+│   ├── ml.py
+│   ├── research.py
+│   ├── requirements.txt
+│   ├── test_app.py
+│   ├── test_pipeline.py
+│   ├── test_research.py
+│   │
+│   └── evaluation/
+│       ├── annotations/
+│       ├── datasets/
+│       ├── reports/
+│       ├── scripts/
+│       ├── sources/
+│       └── README.md
+│
+├── frontend/
+│   ├── src/
+│   ├── tests/
+│   ├── package.json
+│   └── vite.config.ts
+│
+├── shared/
+│   ├── models.json
+│   └── parity.json
+│
+├── RESEARCH.md
+└── README.md
 ```
 
-## Limitations
+## Getting Started
 
-- No human labels; no inter-annotator agreement.
-- L1 sources rest on a fetch tool's answer, and raw snapshots have not been captured (the build workspace could not reach the sites). Run `snapshot_web.py` to upgrade them.
-- For the 35 Check-COVID natural cases the original paper's DOI/URL was found for 33 (fetch-tool confirmed, in `audit_v03.original_paper`); 2 and all HealthVer cases remain unresolved.
-- Few natural genuine contradictions exist; the 3 new ones are news-reported claim/denial pairs, not official-versus-official.
-- Source mix is skewed toward Check-COVID text and World Bank data mirrors.
-- The audit is a single AI pass; proposals can be wrong.
+### Prerequisites
 
-## Next
+- Python 3.10+
+- Node.js and npm
+- Git
 
-Reviewers fill the sheets independently, then adjudicate; run `snapshot_web.py`; find natural genuine contradictions from non-official sources.
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/keshavdhanuka098/Proofroute.git
+cd Proofroute
+```
+
+### 2. Set Up the Backend
+
+```bash
+cd backend
+python -m venv venv
+```
+
+Activate the virtual environment.
+
+**Windows PowerShell:**
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Start the backend:
+
+```bash
+uvicorn app:app --reload
+```
+
+### 3. Set Up the Frontend
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the local development URL displayed by Vite.
+
+*Note: Configure the frontend API endpoint according to the backend configuration before using integrated functionality.*
+
+## Running Tests
+
+From the backend directory:
+
+```bash
+pytest -v
+```
+
+The test suite covers the available application, research, and pipeline tests.
+
+## Research and Documentation
+
+For additional information about the project's research direction, methodology, and technical considerations, see:
+
+- `RESEARCH.md` – Research documentation.
+- `backend/evaluation/README.md` – Evaluation framework documentation.
+- `backend/evaluation/annotations/ANNOTATION_GUIDE.md` – Annotation guidelines.
+
+## Limitations & Responsible Use
+
+ProofRoute is an AI-assisted research and evidence analysis system, not an authoritative fact-checking authority.
+
+- Retrieved sources may contain errors or incomplete information.
+- Evidence relevance does not automatically establish factual correctness.
+- Conflicting information may require human interpretation.
+- Uncertainty assessments should not be interpreted as guaranteed probabilities of truth.
+- Human review remains important for consequential decisions.
+
+Evaluation datasets and reports should be interpreted according to their actual collection, annotation, and validation status. Pending annotations must not be represented as completed human validation.
+
+## Future Scope
+
+Potential research and development directions include:
+
+- Larger and more diverse evidence evaluation datasets.
+- Improved contradiction detection.
+- Stronger source credibility assessment.
+- Multilingual claim verification.
+- Better uncertainty calibration.
+- Expanded human evaluation and benchmarking.
+- Reproducible comparisons across research configurations.
+
+## Contributing
+
+Contributions, suggestions, and research discussions are welcome.
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Implement and test your changes.
+4. Submit a pull request with a clear explanation.
+
+## License
+
+MIT License
+
+---
+ git add README.md
+ git commit -m "Improve project documentation"
+ git push origin main
+
+<p align="center">
+  **ProofRoute — Making AI-assisted research more transparent, traceable, and evidence-aware.**
+</p>
