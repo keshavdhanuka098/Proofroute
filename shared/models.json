@@ -1,0 +1,2 @@
+{"unit":"cost is USD per 1,000 requests","verify_cost_fraction":0.2,"verify_ms":120,
+"models":{"ember":{"cost":0.4,"latency":180},"quartz":{"cost":1.1,"latency":340},"vector":{"cost":2.4,"latency":620},"atlas":{"cost":8,"latency":1400}}}

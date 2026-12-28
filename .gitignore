@@ -1,0 +1,6 @@
+.env
+*.db
+*.joblib
+node_modules
+dist
+__pycache__

@@ -1,0 +1,31 @@
+import {useRef,useState} from 'react';
+import {Canvas,useFrame} from '@react-three/fiber';
+import {Html,Line,OrbitControls,Sparkles,Torus} from '@react-three/drei';
+import {useReducedMotion} from 'framer-motion';
+import {Group,Mesh,Vector3} from 'three';
+import {MODELS,apply,outcomeLabel} from './data';
+import {useApp} from './state';
+const COL={ok:'#C9CFD1',slow:'#E8B34B',degraded:'#E8804B',down:'#E5484D'};
+export type V=[number,number,number];
+export const SYSTEM:Record<string,{name:string;pos:V;about:string}>={input:{name:'Request',pos:[-4.2,1.8,0],about:'Incoming prompts.'},uncertainty:{name:'Uncertainty engine',pos:[-2,2.5,0],about:'Estimates difficulty before a model is chosen.'},router:{name:'Inference router',pos:[0,0,0],about:'Applies limits and picks the cheapest confident model.'},verifier:{name:'Verifier',pos:[.4,-2.9,0],about:'Checks low-confidence answers and triggers escalation.'}};
+const at=(id:string):V=>SYSTEM[id]?.pos??MODELS.find(m=>m.id===id)!.pos;
+function Packet({path,still,offset=0,carry}:{path:string[];still:boolean;offset?:number;carry?:string}){const r=useRef<Mesh>(null),a=useRef(new Vector3()),b=useRef(new Vector3());useFrame(({clock})=>{const n=path.length-1,t=still?n/2:(clock.elapsedTime*1.3+offset)%n,i=Math.floor(t);r.current?.position.copy(a.current.set(...at(path[i])).lerp(b.current.set(...at(path[i+1]??path[i])),t-i))});return <mesh ref={r}><sphereGeometry args={[.11,8,8]}/><meshBasicMaterial color="#C6FF4D"/>{carry&&<Html center position={[0,.35,0]} zIndexRange={[20,0]} style={{pointerEvents:'none'}}><b className="font-mono text-[10px] bg-lime text-ink px-1 whitespace-nowrap">{carry}</b></Html>}</mesh>}
+interface Props{hero?:boolean;selected?:string;path?:string[];fallback?:string;onSelect?:(id:string)=>void;tags?:Record<string,string>;carry?:string}
+function World({hero,selected,onSelect,path,fallback,still,tags,carry}:Props&{still:boolean}){const {faults}=useApp(),g=useRef<Group>(null),[hover,setHover]=useState('');
+ useFrame(({pointer},dt)=>{if(!g.current||still||!hero)return;g.current.rotation.y=Math.sin(performance.now()/6000)*.5+pointer.x*.25;g.current.rotation.x+=(-pointer.y*.2-g.current.rotation.x)*Math.min(1,dt*3)});
+ const events={click:(id:string)=>()=>onSelect?.(id),over:(id:string)=>()=>{setHover(id);if(onSelect)document.body.style.cursor='pointer'},out:()=>{setHover('');document.body.style.cursor=''}};
+ const label=(id:string,name:string,more:string)=>!hero&&<Html center position={[0,-.75,0]} zIndexRange={[10,0]} style={{pointerEvents:'none',whiteSpace:'nowrap'}}><div className="font-mono text-[10px] bg-ink/90 px-1">{name}{hover===id&&' | '+more}</div></Html>;
+ return <group ref={g}>
+  {[2.2,3.4].map((r,i)=><Torus key={r} args={[r,.006,6,80]} rotation={[1.3+i*.5,i*.6,0]}><meshBasicMaterial color="#2a3135"/></Torus>)}
+  <Sparkles count={hero?150:40} scale={9} size={2} speed={still?0:.4} color="#C6FF4D"/>
+  {[['input','uncertainty'],['uncertainty','router'],...MODELS.map(m=>['router',m.id]),...MODELS.map(m=>[m.id,'verifier'])].map(([a,b])=><Line key={a+b} points={[at(a),at(b)]} color={b==='verifier'?'#1c2224':'#3a4347'} lineWidth={1} dashed={faults[b]==='down'||faults[a]==='down'} dashSize={.15} gapSize={.15}/>)}
+  {path&&path.length>1&&<><Line points={path.map(at)} color="#C6FF4D" lineWidth={3}/><Packet key={path.join()} path={path} still={still} carry={carry}/></>}
+  {hero&&MODELS.filter(m=>faults[m.id]!=='down').map((m,i)=><Packet key={m.id} path={['input','uncertainty','router',m.id,'verifier']} offset={i} still={still}/>)}
+  {fallback&&<Line points={[at('router'),at(fallback)]} color="#E8804B" lineWidth={3} dashed dashSize={.2} gapSize={.15}/>}
+  {Object.entries(SYSTEM).map(([id,n])=><group key={id} position={n.pos}><mesh onClick={events.click(id)} onPointerOver={events.over(id)} onPointerOut={events.out}>{id==='router'?<icosahedronGeometry args={[.7,1]}/>:id==='verifier'?<torusGeometry args={[.32,.09,8,24]}/>:<boxGeometry args={[.4,.4,.4]}/>}<meshBasicMaterial color={selected===id?'#ffffff':id==='input'?'#7C8588':'#C6FF4D'} wireframe/></mesh>{label(id,n.name,n.about)}</group>)}
+  {MODELS.map(m=>{const f=faults[m.id]??'ok';return <group key={m.id} position={m.pos}><mesh onClick={events.click(m.id)} onPointerOver={events.over(m.id)} onPointerOut={events.out} scale={hover===m.id?1.2:1}><octahedronGeometry args={[.18+m.compute*.09,0]}/><meshStandardMaterial color={COL[f]} flatShading wireframe={f==='down'} emissive={selected===m.id?'#C6FF4D':'#000000'} emissiveIntensity={.4}/></mesh>{label(m.id,tags?.[m.id]?`${m.name}: ${tags[m.id]}`:m.name,`${f}, ${apply(m,f).latency} ms, $${m.cost}/1k`)}</group>})}
+ </group>}
+export default function Scene(p:Props){const still=!!useReducedMotion();return <Canvas camera={{position:[0,0,p.hero?9:10],fov:50}} dpr={[1,1.5]} fallback={<p className="p-5">3D view needs WebGL. Every other page still works.</p>}><ambientLight intensity={.5}/><directionalLight position={[3,4,5]} intensity={2}/><World {...p} still={still}/>{!p.hero&&<OrbitControls enablePan={false} minDistance={6} maxDistance={18}/>}</Canvas>}
+export function RouteView({path,picker=true,selected,onSelect}:{path?:string[];picker?:boolean;selected?:string;onSelect?:(id:string)=>void}){const {decisions,picked,pick}=useApp(),d=decisions.find(x=>x.id===picked)!,name=(id?:string)=>MODELS.find(m=>m.id===id)?.name;
+ const shown=path??d.path,tags:Record<string,string>={};if(d.model&&shown.includes(d.model.id))tags[d.model.id]=d.served?'serving':'withheld';if(d.fallbackFrom)tags[d.fallbackFrom]='bypassed';
+ return <div className="relative h-full"><Scene path={shown} fallback={d.fallbackFrom} tags={tags} carry={d.id} selected={selected} onSelect={onSelect}/><div className="absolute top-2 left-2 right-2 z-30 flex flex-wrap gap-2 items-center text-xs">{picker&&<select aria-label="Request shown in 3D" className="btn bg-ink max-w-[14rem]" value={picked} onChange={e=>pick(e.target.value)}>{decisions.map(x=><option key={x.id} value={x.id}>{x.id} {x.task.slice(0,40)}</option>)}</select>}<span role="status" className={`bg-ink/90 px-2 py-1 ${d.fallbackFrom||!d.served?'text-orange-400':'text-lime'}`}>{!d.model?`${d.id}: no eligible model`:d.fallbackFrom?`${d.id}: ${name(d.fallbackFrom)} bypassed, rerouted to ${name(d.model.id)}`:`${d.id}: ${name(d.model.id)}, ${outcomeLabel(d)}`}</span></div></div>}

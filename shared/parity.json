@@ -1,0 +1,161 @@
+[
+ {
+  "name": "failed then verified retry",
+  "difficulty": 69,
+  "strict": true,
+  "max_cost": 10,
+  "max_latency": 2000,
+  "check_first": true,
+  "verdicts": [
+   false,
+   true
+  ],
+  "called": [
+   "ember",
+   "quartz"
+  ],
+  "cost": 1.8,
+  "served": true,
+  "verified": true
+ },
+ {
+  "name": "strict repeated failure",
+  "difficulty": 69,
+  "strict": true,
+  "max_cost": 20,
+  "max_latency": 4500,
+  "check_first": true,
+  "verdicts": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "called": [
+   "ember",
+   "quartz",
+   "vector",
+   "atlas"
+  ],
+  "cost": 14.28,
+  "served": false,
+  "verified": false
+ },
+ {
+  "name": "non-strict failed, budget gone",
+  "difficulty": 69,
+  "strict": false,
+  "max_cost": 0.5,
+  "max_latency": 2000,
+  "check_first": true,
+  "verdicts": [
+   false
+  ],
+  "called": [
+   "ember"
+  ],
+  "cost": 0.48,
+  "served": true,
+  "verified": false
+ },
+ {
+  "name": "non-strict unchecked retry",
+  "difficulty": 69,
+  "strict": false,
+  "max_cost": 1.6,
+  "max_latency": 2000,
+  "check_first": true,
+  "verdicts": [
+   false
+  ],
+  "called": [
+   "ember",
+   "quartz"
+  ],
+  "cost": 1.58,
+  "served": true,
+  "verified": false
+ },
+ {
+  "name": "strict will not retry unchecked",
+  "difficulty": 69,
+  "strict": true,
+  "max_cost": 1.6,
+  "max_latency": 2000,
+  "check_first": true,
+  "verdicts": [
+   false
+  ],
+  "called": [
+   "ember"
+  ],
+  "cost": 0.48,
+  "served": false,
+  "verified": false
+ },
+ {
+  "name": "strict nothing affordable",
+  "difficulty": 69,
+  "strict": true,
+  "max_cost": 0.4,
+  "max_latency": 2000,
+  "check_first": true,
+  "verdicts": [],
+  "called": [],
+  "cost": 0,
+  "served": false,
+  "verified": false
+ },
+ {
+  "name": "exact cost boundary",
+  "difficulty": 69,
+  "strict": true,
+  "max_cost": 1.8,
+  "max_latency": 2000,
+  "check_first": true,
+  "verdicts": [
+   false,
+   true
+  ],
+  "called": [
+   "ember",
+   "quartz"
+  ],
+  "cost": 1.8,
+  "served": true,
+  "verified": true
+ },
+ {
+  "name": "one ms short",
+  "difficulty": 69,
+  "strict": true,
+  "max_cost": 10,
+  "max_latency": 759,
+  "check_first": true,
+  "verdicts": [
+   false,
+   true
+  ],
+  "called": [
+   "ember"
+  ],
+  "cost": 0.48,
+  "served": false,
+  "verified": false
+ },
+ {
+  "name": "check not required",
+  "difficulty": 60,
+  "strict": false,
+  "max_cost": 10,
+  "max_latency": 2000,
+  "check_first": false,
+  "verdicts": [],
+  "called": [
+   "ember"
+  ],
+  "cost": 0.4,
+  "served": true,
+  "verified": false
+ }
+]
