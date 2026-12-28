@@ -1,4 +1,4 @@
-# ProofRoute evaluation dataset, v0.3
+# ProofRoute 
 
 Evidence-support and contradiction cases for evaluating ProofRoute. This directory holds data and scripts only; the ProofRoute application is untouched.
 
